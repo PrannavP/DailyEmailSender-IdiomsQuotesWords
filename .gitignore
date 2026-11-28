@@ -1,0 +1,13 @@
+# Environment secrets (NEVER commit .env)
+.env
+
+# Runtime state & logs
+data/sent_history.json
+*.log
+preview.html
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.venv/
+venv/

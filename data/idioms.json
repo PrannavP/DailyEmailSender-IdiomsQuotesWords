@@ -1,0 +1,4036 @@
+{
+    "metadata": {
+        "title": "English Idioms Collection",
+        "description": "A curated, non-repeating collection of English idioms with meanings and real-world usage examples.",
+        "total_count": 671,
+        "schema_version": "1.0"
+    },
+    "idioms": [
+        {
+            "id": 1,
+            "idiom": "A blessing in disguise",
+            "meaning": "Something that seems bad at first but results in something good later.",
+            "usage_example": "Losing that toxic job turned out to be a blessing in disguise when she founded her own company."
+        },
+        {
+            "id": 2,
+            "idiom": "A dime a dozen",
+            "meaning": "Very common and of little special value.",
+            "usage_example": "Generic coffee shops are a dime a dozen in this neighborhood."
+        },
+        {
+            "id": 3,
+            "idiom": "A drop in the ocean",
+            "meaning": "A very small amount compared with what is needed.",
+            "usage_example": "The initial donation was a drop in the ocean compared to the cost of rebuilding the hospital."
+        },
+        {
+            "id": 4,
+            "idiom": "A leopard cannot change its spots",
+            "meaning": "A person's fundamental character or nature cannot easily change.",
+            "usage_example": "He promised he wouldn't gossip anymore, but a leopard cannot change its spots."
+        },
+        {
+            "id": 5,
+            "idiom": "A penny for your thoughts",
+            "meaning": "A way of asking someone what they are thinking about.",
+            "usage_example": "You've been staring out the window for ten minutes—a penny for your thoughts?"
+        },
+        {
+            "id": 6,
+            "idiom": "A picture is worth a thousand words",
+            "meaning": "A visual image conveys complex ideas more effectively than a long verbal description.",
+            "usage_example": "Instead of writing three pages of specs, she sketched a diagram because a picture is worth a thousand words."
+        },
+        {
+            "id": 7,
+            "idiom": "A piece of cake",
+            "meaning": "Something very easy to accomplish.",
+            "usage_example": "After months of practice, the final driving test was a piece of cake."
+        },
+        {
+            "id": 8,
+            "idiom": "A taste of your own medicine",
+            "meaning": "Experiencing the same unpleasant treatment you have given to others.",
+            "usage_example": "When the habitual prankster fell for an office gag, everyone laughed that he got a taste of his own medicine."
+        },
+        {
+            "id": 9,
+            "idiom": "Actions speak louder than words",
+            "meaning": "What people do reveals their true intentions better than what they say.",
+            "usage_example": "He kept apologizing, but she reminded him that actions speak louder than words."
+        },
+        {
+            "id": 10,
+            "idiom": "Add fuel to the fire",
+            "meaning": "To make an already bad or tense situation worse.",
+            "usage_example": "Interrupting him with sarcastic remarks only added fuel to the fire."
+        },
+        {
+            "id": 11,
+            "idiom": "Add insult to injury",
+            "meaning": "To make a bad situation even worse by adding humiliation or another setback.",
+            "usage_example": "First his flight was canceled, and to add insult to injury, the airline lost his luggage."
+        },
+        {
+            "id": 12,
+            "idiom": "Against the clock",
+            "meaning": "Working hurriedly to finish before a strict deadline.",
+            "usage_example": "The surgeons worked against the clock to stabilize the patient."
+        },
+        {
+            "id": 13,
+            "idiom": "All bark and no bite",
+            "meaning": "Full of tough talk or threats but unwilling to take real action.",
+            "usage_example": "Don't worry about the neighbor yelling—he's all bark and no bite."
+        },
+        {
+            "id": 14,
+            "idiom": "All ears",
+            "meaning": "Fully attentive and eager to listen.",
+            "usage_example": "Tell me everything about the proposal; I'm all ears."
+        },
+        {
+            "id": 15,
+            "idiom": "All in the same boat",
+            "meaning": "Facing the exact same difficult situation together.",
+            "usage_example": "With the market downturn affecting every department, we are all in the same boat."
+        },
+        {
+            "id": 16,
+            "idiom": "All Greek to me",
+            "meaning": "Completely incomprehensible or unfamiliar.",
+            "usage_example": "I tried reading the quantum mechanics paper, but it was all Greek to me."
+        },
+        {
+            "id": 17,
+            "idiom": "All thumbs",
+            "meaning": "Clumsy with one's hands.",
+            "usage_example": "I'm all thumbs when it comes to threading a needle."
+        },
+        {
+            "id": 18,
+            "idiom": "An arm and a leg",
+            "meaning": "An exorbitantly high price.",
+            "usage_example": "Repairing the vintage transmission cost him an arm and a leg."
+        },
+        {
+            "id": 19,
+            "idiom": "Apple of one's eye",
+            "meaning": "Someone who is deeply cherished above all others.",
+            "usage_example": "His youngest granddaughter has always been the apple of his eye."
+        },
+        {
+            "id": 20,
+            "idiom": "At the drop of a hat",
+            "meaning": "Immediately and without hesitation.",
+            "usage_example": "Whenever her friends need help moving, she shows up at the drop of a hat."
+        },
+        {
+            "id": 21,
+            "idiom": "At the eleventh hour",
+            "meaning": "At the very last possible moment before a deadline.",
+            "usage_example": "The negotiating teams reached a compromise at the eleventh hour."
+        },
+        {
+            "id": 22,
+            "idiom": "At wit's end",
+            "meaning": "Completely perplexed and unsure what to do next.",
+            "usage_example": "After three failed attempts to fix the server, the engineer was at his wit's end."
+        },
+        {
+            "id": 23,
+            "idiom": "Back to square one",
+            "meaning": "Forced to start over from the beginning.",
+            "usage_example": "When the client rejected the prototype, the design team went back to square one."
+        },
+        {
+            "id": 24,
+            "idiom": "Back to the drawing board",
+            "meaning": "Returning to the planning stage after a plan fails.",
+            "usage_example": "The initial campaign flopped, so it's back to the drawing board."
+        },
+        {
+            "id": 25,
+            "idiom": "Ball is in your court",
+            "meaning": "It is now your turn to make a decision or take action.",
+            "usage_example": "I've sent over the revised contract, so the ball is in your court."
+        },
+        {
+            "id": 26,
+            "idiom": "Barking up the wrong tree",
+            "meaning": "Pursuing a mistaken line of inquiry or blaming the wrong person.",
+            "usage_example": "If you think Maya leaked the memo, you're barking up the wrong tree."
+        },
+        {
+            "id": 27,
+            "idiom": "Beat around the bush",
+            "meaning": "To avoid addressing the main point directly.",
+            "usage_example": "Stop beating around the bush and tell me whether we got the funding."
+        },
+        {
+            "id": 28,
+            "idiom": "Beat the clock",
+            "meaning": "To finish a task before the deadline expires.",
+            "usage_example": "They submitted the grant application three minutes early to beat the clock."
+        },
+        {
+            "id": 29,
+            "idiom": "Bed of roses",
+            "meaning": "An easy, comfortable, and trouble-free life or situation.",
+            "usage_example": "Running a startup is rewarding, though it's certainly no bed of roses."
+        },
+        {
+            "id": 30,
+            "idiom": "Behind closed doors",
+            "meaning": "In private, away from public view.",
+            "usage_example": "The board hammered out the merger terms behind closed doors."
+        },
+        {
+            "id": 31,
+            "idiom": "Bend over backwards",
+            "meaning": "To make an extraordinary effort to help or accommodate someone.",
+            "usage_example": "The hotel staff bent over backwards to arrange a last-minute anniversary dinner."
+        },
+        {
+            "id": 32,
+            "idiom": "Best of both worlds",
+            "meaning": "Enjoying the advantages of two different situations simultaneously.",
+            "usage_example": "Working remotely from a coastal town gives her the best of both worlds."
+        },
+        {
+            "id": 33,
+            "idiom": "Best thing since sliced bread",
+            "meaning": "An exceptionally good innovation or idea.",
+            "usage_example": "When the new automation script launched, the team acted like it was the best thing since sliced bread."
+        },
+        {
+            "id": 34,
+            "idiom": "Better late than never",
+            "meaning": "Doing something after the expected time is preferable to not doing it at all.",
+            "usage_example": "He finally learned to swim at fifty—better late than never."
+        },
+        {
+            "id": 35,
+            "idiom": "Between a rock and a hard place",
+            "meaning": "Caught between two equally difficult or unpleasant choices.",
+            "usage_example": "Cutting staff or raising prices left the owner between a rock and a hard place."
+        },
+        {
+            "id": 36,
+            "idiom": "Beyond the pale",
+            "meaning": "Unacceptable and outside the bounds of proper behavior.",
+            "usage_example": "Mocking a colleague's personal tragedy was completely beyond the pale."
+        },
+        {
+            "id": 37,
+            "idiom": "Bite off more than you can chew",
+            "meaning": "To take on a task that is too large or difficult to manage.",
+            "usage_example": "By enrolling in six advanced seminars at once, he bit off more than he could chew."
+        },
+        {
+            "id": 38,
+            "idiom": "Bite the bullet",
+            "meaning": "To face an unpleasant or difficult situation with resolve.",
+            "usage_example": "She decided to bite the bullet and schedule the overdue root canal."
+        },
+        {
+            "id": 39,
+            "idiom": "Bite the dust",
+            "meaning": "To fail, break down, or come to an end.",
+            "usage_example": "After twelve loyal years, my old laptop finally bit the dust."
+        },
+        {
+            "id": 40,
+            "idiom": "Bite the hand that feeds you",
+            "meaning": "To harm or act ungratefully toward someone who supports you.",
+            "usage_example": "Criticizing the mentor who funded his studio was biting the hand that feeds him."
+        },
+        {
+            "id": 41,
+            "idiom": "Bite your tongue",
+            "meaning": "To stop yourself from saying something you might regret.",
+            "usage_example": "I had to bite my tongue during the meeting to keep from laughing."
+        },
+        {
+            "id": 42,
+            "idiom": "Black sheep",
+            "meaning": "A member of a group or family who stands out for being different or disreputable.",
+            "usage_example": "As an artist in a family of accountants, he playfully called himself the black sheep."
+        },
+        {
+            "id": 43,
+            "idiom": "Blow off steam",
+            "meaning": "To release pent-up stress, anger, or energy.",
+            "usage_example": "She hits the punching bag every Friday evening to blow off steam."
+        },
+        {
+            "id": 44,
+            "idiom": "Blow one's own trumpet",
+            "meaning": "To boast about one's own achievements.",
+            "usage_example": "He rarely blows his own trumpet, even though he led the entire project."
+        },
+        {
+            "id": 45,
+            "idiom": "Blow the whistle",
+            "meaning": "To expose illegal, unethical, or hidden wrongdoing.",
+            "usage_example": "An internal auditor blew the whistle on the accounting irregularities."
+        },
+        {
+            "id": 46,
+            "idiom": "Blue in the face",
+            "meaning": "Exhausted from talking or arguing without achieving any result.",
+            "usage_example": "You can explain the rules until you're blue in the face, and he still won't listen."
+        },
+        {
+            "id": 47,
+            "idiom": "Bolt from the blue",
+            "meaning": "A sudden, completely unexpected event or piece of news.",
+            "usage_example": "Her sudden resignation came as a bolt from the blue."
+        },
+        {
+            "id": 48,
+            "idiom": "Bone to pick",
+            "meaning": "A grievance or issue to discuss with someone.",
+            "usage_example": "I have a bone to pick with you about the chores you skipped last week."
+        },
+        {
+            "id": 49,
+            "idiom": "Born with a silver spoon in one's mouth",
+            "meaning": "Born into great wealth and privilege.",
+            "usage_example": "He was born with a silver spoon in his mouth and never had to worry about tuition."
+        },
+        {
+            "id": 50,
+            "idiom": "Break a leg",
+            "meaning": "A theatrical expression wishing someone good luck.",
+            "usage_example": "Before the curtain rose, the director whispered, 'Break a leg!'"
+        },
+        {
+            "id": 51,
+            "idiom": "Break the bank",
+            "meaning": "To cost more money than one can afford.",
+            "usage_example": "We want a cozy vacation that won't break the bank."
+        },
+        {
+            "id": 52,
+            "idiom": "Break the ice",
+            "meaning": "To ease initial tension and start conversation in an awkward setting.",
+            "usage_example": "The host told a quick self-deprecating joke to break the ice."
+        },
+        {
+            "id": 53,
+            "idiom": "Break the mold",
+            "meaning": "To do something in a completely original way, departing from tradition.",
+            "usage_example": "Her documentary broke the mold by letting the subjects edit the footage themselves."
+        },
+        {
+            "id": 54,
+            "idiom": "Bring home the bacon",
+            "meaning": "To earn the income needed to support a household.",
+            "usage_example": "Both partners worked hard to bring home the bacon while raising three kids."
+        },
+        {
+            "id": 55,
+            "idiom": "Bring to the table",
+            "meaning": "To contribute valuable skills, resources, or ideas to a group.",
+            "usage_example": "Every candidate brings something unique to the table."
+        },
+        {
+            "id": 56,
+            "idiom": "Brush under the carpet",
+            "meaning": "To hide or ignore an embarrassing problem instead of solving it.",
+            "usage_example": "You can't just brush safety violations under the carpet."
+        },
+        {
+            "id": 57,
+            "idiom": "Burn bridges",
+            "meaning": "To destroy relationships so that returning to them is impossible.",
+            "usage_example": "Even if you dislike the role, leave gracefully and don't burn bridges."
+        },
+        {
+            "id": 58,
+            "idiom": "Burn the candle at both ends",
+            "meaning": "To overwork by staying up late and waking up early.",
+            "usage_example": "Studying for the bar exam while working full-time had her burning the candle at both ends."
+        },
+        {
+            "id": 59,
+            "idiom": "Burn the midnight oil",
+            "meaning": "To work or study late into the night.",
+            "usage_example": "The developers burned the midnight oil to patch the bug before launch."
+        },
+        {
+            "id": 60,
+            "idiom": "Bury the hatchet",
+            "meaning": "To end a long-standing quarrel and make peace.",
+            "usage_example": "After years of rivalry, the two siblings finally buried the hatchet."
+        },
+        {
+            "id": 61,
+            "idiom": "Butterflies in one's stomach",
+            "meaning": "A nervous, fluttering feeling before an important event.",
+            "usage_example": "Even seasoned speakers still get butterflies in their stomach before stepping onstage."
+        },
+        {
+            "id": 62,
+            "idiom": "By hook or by crook",
+            "meaning": "By any means necessary, whether straightforward or unconventional.",
+            "usage_example": "She swore she would finish the marathon by hook or by crook."
+        },
+        {
+            "id": 63,
+            "idiom": "By the book",
+            "meaning": "Strictly following all official rules and procedures.",
+            "usage_example": "The new inspector does everything by the book, so keep your logs accurate."
+        },
+        {
+            "id": 64,
+            "idiom": "By the skin of one's teeth",
+            "meaning": "Barely managing to succeed or escape.",
+            "usage_example": "We caught the last ferry back to the mainland by the skin of our teeth."
+        },
+        {
+            "id": 65,
+            "idiom": "Call a spade a spade",
+            "meaning": "To speak plainly and honestly without sugarcoating.",
+            "usage_example": "Let's call a spade a spade: the launch missed every target."
+        },
+        {
+            "id": 66,
+            "idiom": "Call it a day",
+            "meaning": "To stop working for the rest of the day.",
+            "usage_example": "We've painted three rooms already; let's call it a day."
+        },
+        {
+            "id": 67,
+            "idiom": "Call the shots",
+            "meaning": "To be the person in charge making the key decisions.",
+            "usage_example": "Although he holds an advisory title, everyone knows she calls the shots."
+        },
+        {
+            "id": 68,
+            "idiom": "Can of worms",
+            "meaning": "A complicated situation that causes many new problems once opened.",
+            "usage_example": "Auditing last decade's vendor contracts opened a real can of worms."
+        },
+        {
+            "id": 69,
+            "idiom": "Can't judge a book by its cover",
+            "meaning": "You cannot determine true quality or character from outward appearance alone.",
+            "usage_example": "The diner looks shabby from outside, but you can't judge a book by its cover—the food is extraordinary."
+        },
+        {
+            "id": 70,
+            "idiom": "Can't see the forest for the trees",
+            "meaning": "So focused on minor details that one misses the broader picture.",
+            "usage_example": "Obsessing over font kerning made them miss the forest for the trees."
+        },
+        {
+            "id": 71,
+            "idiom": "Carry a torch for",
+            "meaning": "To harbor unrequited or lingering romantic feelings for someone.",
+            "usage_example": "Years after college, he still secretly carried a torch for his lab partner."
+        },
+        {
+            "id": 72,
+            "idiom": "Castles in the air",
+            "meaning": "Unrealistic daydreams or impractical plans.",
+            "usage_example": "Without a viable budget, his expansion plan is just building castles in the air."
+        },
+        {
+            "id": 73,
+            "idiom": "Cat got your tongue",
+            "meaning": "Asked when someone is unexpectedly silent or hesitant to speak.",
+            "usage_example": "You were so talkative a minute ago—cat got your tongue?"
+        },
+        {
+            "id": 74,
+            "idiom": "Catch-22",
+            "meaning": "A paradoxical dilemma where mutually conflicting rules make escape impossible.",
+            "usage_example": "Needing work experience to get your first job is a classic catch-22."
+        },
+        {
+            "id": 75,
+            "idiom": "Caught red-handed",
+            "meaning": "Caught in the very act of committing a wrongdoing.",
+            "usage_example": "The raccoon was caught red-handed raiding the campsite cooler."
+        },
+        {
+            "id": 76,
+            "idiom": "Change of heart",
+            "meaning": "A shift in opinion, attitude, or decision.",
+            "usage_example": "He planned to sell the cabin, then had a sudden change of heart."
+        },
+        {
+            "id": 77,
+            "idiom": "Change one's tune",
+            "meaning": "To reverse one's opinion or attitude, often out of self-interest.",
+            "usage_example": "Once she saw the revenue numbers, she quickly changed her tune about the product."
+        },
+        {
+            "id": 78,
+            "idiom": "Chasing rainbows",
+            "meaning": "Pursuing unrealistic or unattainable goals.",
+            "usage_example": "Investors warned him to stop chasing rainbows and focus on core customers."
+        },
+        {
+            "id": 79,
+            "idiom": "Chip off the old block",
+            "meaning": "Someone who strongly resembles a parent in character or talent.",
+            "usage_example": "With his dry wit and love of carpentry, Leo is a chip off the old block."
+        },
+        {
+            "id": 80,
+            "idiom": "Chip on one's shoulder",
+            "meaning": "A lingering resentment or defensive attitude over a perceived grievance.",
+            "usage_example": "He walked into the interview with a chip on his shoulder about his former employer."
+        },
+        {
+            "id": 81,
+            "idiom": "Clean slate",
+            "meaning": "A fresh start without past mistakes held against you.",
+            "usage_example": "Moving to a new city gave her the clean slate she needed."
+        },
+        {
+            "id": 82,
+            "idiom": "Clear the air",
+            "meaning": "To resolve misunderstandings or lingering tension through open conversation.",
+            "usage_example": "They grabbed coffee after the tense meeting to clear the air."
+        },
+        {
+            "id": 83,
+            "idiom": "Close call",
+            "meaning": "A narrow escape from danger or disaster.",
+            "usage_example": "Swerving around the fallen tree branch was a close call."
+        },
+        {
+            "id": 84,
+            "idiom": "Close shave",
+            "meaning": "A very narrow escape from harm or failure.",
+            "usage_example": "Passing the inspection with one point to spare was a close shave."
+        },
+        {
+            "id": 85,
+            "idiom": "Cloud nine",
+            "meaning": "A state of extreme happiness or euphoria.",
+            "usage_example": "Ever since she won the fellowship, she's been on cloud nine."
+        },
+        {
+            "id": 86,
+            "idiom": "Cold feet",
+            "meaning": "Sudden nervousness or doubt before a major commitment.",
+            "usage_example": "He got cold feet the night before signing the franchise agreement."
+        },
+        {
+            "id": 87,
+            "idiom": "Cold shoulder",
+            "meaning": "Deliberate indifference or unfriendliness toward someone.",
+            "usage_example": "After the rumor spread, several neighbors gave him the cold shoulder."
+        },
+        {
+            "id": 88,
+            "idiom": "Cold turkey",
+            "meaning": "Abruptly and completely stopping a habit or addiction.",
+            "usage_example": "She quit drinking soda cold turkey on New Year's Day."
+        },
+        {
+            "id": 89,
+            "idiom": "Come full circle",
+            "meaning": "To return to the starting point after a long sequence of events.",
+            "usage_example": "Teaching at the elementary school she attended as a child brought her life full circle."
+        },
+        {
+            "id": 90,
+            "idiom": "Come hell or high water",
+            "meaning": "No matter what obstacles or difficulties arise.",
+            "usage_example": "We will deliver the shipment by Friday, come hell or high water."
+        },
+        {
+            "id": 91,
+            "idiom": "Come out of the woodwork",
+            "meaning": "To appear suddenly after being absent or hidden, often opportunistically.",
+            "usage_example": "As soon as he won the lottery, distant cousins came out of the woodwork."
+        },
+        {
+            "id": 92,
+            "idiom": "Come rain or shine",
+            "meaning": "Regardless of weather or circumstances.",
+            "usage_example": "The farmers market operates every Saturday morning, come rain or shine."
+        },
+        {
+            "id": 93,
+            "idiom": "Cook the books",
+            "meaning": "To falsify financial records deliberately.",
+            "usage_example": "Regulators discovered the CFO had been cooking the books for three years."
+        },
+        {
+            "id": 94,
+            "idiom": "Cool as a cucumber",
+            "meaning": "Remarkably calm and composed under pressure.",
+            "usage_example": "While everyone panicked over the power outage, the stage manager stayed cool as a cucumber."
+        },
+        {
+            "id": 95,
+            "idiom": "Cost a pretty penny",
+            "meaning": "To be quite expensive.",
+            "usage_example": "Restoring the antique stained-glass windows cost a pretty penny."
+        },
+        {
+            "id": 96,
+            "idiom": "Couch potato",
+            "meaning": "Someone who spends excessive time sitting and watching television.",
+            "usage_example": "After a brutal week at work, I intend to be a total couch potato all Sunday."
+        },
+        {
+            "id": 97,
+            "idiom": "Count your chickens before they hatch",
+            "meaning": "To assume success before it actually happens.",
+            "usage_example": "Wait until the offer is signed—don't count your chickens before they hatch."
+        },
+        {
+            "id": 98,
+            "idiom": "Crack of dawn",
+            "meaning": "Very early in the morning, right at sunrise.",
+            "usage_example": "The photographers hiked to the ridge at the crack of dawn."
+        },
+        {
+            "id": 99,
+            "idiom": "Cream of the crop",
+            "meaning": "The very best members of a group.",
+            "usage_example": "Only the cream of the crop advances to the national finals."
+        },
+        {
+            "id": 100,
+            "idiom": "Crocodile tears",
+            "meaning": "Insincere or performative expressions of sorrow.",
+            "usage_example": "No one believed his crocodile tears after he sabotaged his rival's bid."
+        },
+        {
+            "id": 101,
+            "idiom": "Cross that bridge when we come to it",
+            "meaning": "Deal with a potential problem only if and when it actually occurs.",
+            "usage_example": "We might outgrow this office next year, but we'll cross that bridge when we come to it."
+        },
+        {
+            "id": 102,
+            "idiom": "Cry over spilled milk",
+            "meaning": "To waste energy regretting a past mistake that cannot be undone.",
+            "usage_example": "The vase is broken; there's no use crying over spilled milk."
+        },
+        {
+            "id": 103,
+            "idiom": "Cry wolf",
+            "meaning": "To raise repeated false alarms so people stop believing you.",
+            "usage_example": "After crying wolf about minor glitches all month, no one reacted when the real outage hit."
+        },
+        {
+            "id": 104,
+            "idiom": "Curiosity killed the cat",
+            "meaning": "Excessive inquisitiveness can lead to trouble.",
+            "usage_example": "Stop poking around the locked archive—remember, curiosity killed the cat."
+        },
+        {
+            "id": 105,
+            "idiom": "Cut corners",
+            "meaning": "To do something hastily or cheaply at the expense of quality or safety.",
+            "usage_example": "The contractor cut corners on insulation, and the pipes froze in January."
+        },
+        {
+            "id": 106,
+            "idiom": "Cut from the same cloth",
+            "meaning": "Very similar in character, values, or temperament.",
+            "usage_example": "You can tell the two founders are cut from the same cloth by how fiercely they debate."
+        },
+        {
+            "id": 107,
+            "idiom": "Cut it fine",
+            "meaning": "To leave barely enough time or margin to complete something.",
+            "usage_example": "Arriving at the gate two minutes before boarding closes is cutting it fine."
+        },
+        {
+            "id": 108,
+            "idiom": "Cut off your nose to spite your face",
+            "meaning": "To harm yourself while trying to get back at someone else.",
+            "usage_example": "Refusing a fair buyout just to irritate your co-founder is cutting off your nose to spite your face."
+        },
+        {
+            "id": 109,
+            "idiom": "Cut someone some slack",
+            "meaning": "To judge someone less harshly or give them extra leeway.",
+            "usage_example": "It's his first week on the desk, so cut him some slack."
+        },
+        {
+            "id": 110,
+            "idiom": "Cut the mustard",
+            "meaning": "To meet the required standard of performance.",
+            "usage_example": "The backup battery simply didn't cut the mustard during cold-weather trials."
+        },
+        {
+            "id": 111,
+            "idiom": "Cut to the chase",
+            "meaning": "To skip preliminaries and get straight to the essential point.",
+            "usage_example": "We only have ten minutes left, so let's cut to the chase."
+        },
+        {
+            "id": 112,
+            "idiom": "Dark horse",
+            "meaning": "A little-known competitor who unexpectedly achieves success.",
+            "usage_example": "The unseeded teenager proved to be the dark horse of the chess tournament."
+        },
+        {
+            "id": 113,
+            "idiom": "Dead ringer",
+            "meaning": "Someone or something that looks almost identical to another.",
+            "usage_example": "In that hat, your brother is a dead ringer for our grandfather."
+        },
+        {
+            "id": 114,
+            "idiom": "Dead weight",
+            "meaning": "A person or thing that contributes nothing and slows progress down.",
+            "usage_example": "Removing the legacy plugins eliminated dead weight from the website."
+        },
+        {
+            "id": 115,
+            "idiom": "Devil's advocate",
+            "meaning": "Someone who argues an opposing view to test the strength of an idea.",
+            "usage_example": "Let me play devil's advocate: what happens if our main supplier raises prices?"
+        },
+        {
+            "id": 116,
+            "idiom": "Diamond in the rough",
+            "meaning": "Someone or something with great potential hidden beneath a rough exterior.",
+            "usage_example": "The rundown bookstore was a diamond in the rough waiting for fresh shelves."
+        },
+        {
+            "id": 117,
+            "idiom": "Do or die",
+            "meaning": "A critical situation requiring total commitment with no margin for failure.",
+            "usage_example": "Game seven was a do-or-die match for the championship."
+        },
+        {
+            "id": 118,
+            "idiom": "Dog days of summer",
+            "meaning": "The hottest, most sultry weeks of late summer.",
+            "usage_example": "During the dog days of summer, the whole town slows down after noon."
+        },
+        {
+            "id": 119,
+            "idiom": "Don't give up the day job",
+            "meaning": "A humorous remark suggesting someone is not skilled enough at a hobby to turn professional.",
+            "usage_example": "Your karaoke was enthusiastic, though I wouldn't give up the day job."
+        },
+        {
+            "id": 120,
+            "idiom": "Don't put all your eggs in one basket",
+            "meaning": "Do not risk everything on a single venture or plan.",
+            "usage_example": "Diversify your portfolio so you don't put all your eggs in one basket."
+        },
+        {
+            "id": 121,
+            "idiom": "Double-edged sword",
+            "meaning": "Something that brings both significant benefits and serious drawbacks.",
+            "usage_example": "Viral publicity can be a double-edged sword for a tiny restaurant."
+        },
+        {
+            "id": 122,
+            "idiom": "Down in the dumps",
+            "meaning": "Feeling gloomy, discouraged, or depressed.",
+            "usage_example": "He's been down in the dumps ever since his band broke up."
+        },
+        {
+            "id": 123,
+            "idiom": "Down to earth",
+            "meaning": "Practical, humble, and unpretentious.",
+            "usage_example": "Despite winning three awards, the director remains remarkably down to earth."
+        },
+        {
+            "id": 124,
+            "idiom": "Down to the wire",
+            "meaning": "Continuing right up until the final moment before a decision or finish.",
+            "usage_example": "The city council vote went down to the wire."
+        },
+        {
+            "id": 125,
+            "idiom": "Draw a blank",
+            "meaning": "To fail to remember or find an answer.",
+            "usage_example": "I know her face well, but I'm drawing a blank on her last name."
+        },
+        {
+            "id": 126,
+            "idiom": "Draw the line",
+            "meaning": "To set a firm boundary beyond which one will not go.",
+            "usage_example": "I'm happy to help edit the draft, but I draw the line at writing it for you."
+        },
+        {
+            "id": 127,
+            "idiom": "Draw the short straw",
+            "meaning": "To be the unlucky person chosen for an undesirable task.",
+            "usage_example": "Someone had to shovel the driveway at 5 a.m., and I drew the short straw."
+        },
+        {
+            "id": 128,
+            "idiom": "Dressed to the nines",
+            "meaning": "Wearing very fashionable, formal, or impressive attire.",
+            "usage_example": "Everyone showed up to the charity gala dressed to the nines."
+        },
+        {
+            "id": 129,
+            "idiom": "Drive someone up the wall",
+            "meaning": "To intensely irritate or exasperate someone.",
+            "usage_example": "That dripping faucet in the hallway is driving me up the wall."
+        },
+        {
+            "id": 130,
+            "idiom": "Drop the ball",
+            "meaning": "To make a careless mistake or fail to fulfill a responsibility.",
+            "usage_example": "We really dropped the ball by forgetting to confirm the catering order."
+        },
+        {
+            "id": 131,
+            "idiom": "Dutch courage",
+            "meaning": "Bravery or confidence gained from drinking alcohol.",
+            "usage_example": "He took a sip of whiskey for Dutch courage before approaching the microphone."
+        },
+        {
+            "id": 132,
+            "idiom": "Eager beaver",
+            "meaning": "An enthusiastically diligent and hardworking person.",
+            "usage_example": "The new intern is an eager beaver who arrives thirty minutes early every day."
+        },
+        {
+            "id": 133,
+            "idiom": "Early bird catches the worm",
+            "meaning": "Those who start early gain the best opportunities.",
+            "usage_example": "We lined up before the estate sale opened—the early bird catches the worm."
+        },
+        {
+            "id": 134,
+            "idiom": "Easier said than done",
+            "meaning": "Much simpler to talk about than to actually execute.",
+            "usage_example": "Maintaining a completely clutter-free garage is easier said than done."
+        },
+        {
+            "id": 135,
+            "idiom": "Eat humble pie",
+            "meaning": "To admit one's error and accept humiliation gracefully.",
+            "usage_example": "After boasting his forecast was foolproof, he had to eat humble pie when sales dropped."
+        },
+        {
+            "id": 136,
+            "idiom": "Eat one's words",
+            "meaning": "To be forced to retract a confident statement that proved wrong.",
+            "usage_example": "When the rookie scored a hat trick, every skeptic had to eat their words."
+        },
+        {
+            "id": 137,
+            "idiom": "Elephant in the room",
+            "meaning": "An obvious, major issue that everyone avoids mentioning.",
+            "usage_example": "Nobody wanted to address the elephant in the room: the missing quarterly budget."
+        },
+        {
+            "id": 138,
+            "idiom": "End of one's tether",
+            "meaning": "At the absolute limit of one's patience or endurance.",
+            "usage_example": "With the toddler awake all night, both parents were at the end of their tether."
+        },
+        {
+            "id": 139,
+            "idiom": "Every cloud has a silver lining",
+            "meaning": "Even the bleakest situation contains a hopeful or beneficial aspect.",
+            "usage_example": "The storm ruined our picnic, but every cloud has a silver lining—we discovered a cozy bakery nearby."
+        },
+        {
+            "id": 140,
+            "idiom": "Every dog has its day",
+            "meaning": "Everyone eventually enjoys a period of good fortune or recognition.",
+            "usage_example": "Keep practicing your craft; every dog has its day."
+        },
+        {
+            "id": 141,
+            "idiom": "Face the music",
+            "meaning": "To accept and deal with the unpleasant consequences of one's actions.",
+            "usage_example": "After missing three deadlines, he walked into the manager's office to face the music."
+        },
+        {
+            "id": 142,
+            "idiom": "Fair-weather friend",
+            "meaning": "Someone who stays loyal only during good times and disappears in crises.",
+            "usage_example": "When the startup ran low on cash, we quickly learned who our fair-weather friends were."
+        },
+        {
+            "id": 143,
+            "idiom": "Fall between two stools",
+            "meaning": "To fail because of trying to serve two incompatible goals at once.",
+            "usage_example": "The hybrid gadget fell between two stools—too bulky as a watch and too small as a phone."
+        },
+        {
+            "id": 144,
+            "idiom": "Fall on deaf ears",
+            "meaning": "To be ignored or disregarded completely.",
+            "usage_example": "Our repeated warnings about the leaky roof fell on deaf ears."
+        },
+        {
+            "id": 145,
+            "idiom": "Fall short of the mark",
+            "meaning": "To fail to achieve the expected standard or target.",
+            "usage_example": "The sequel fell short of the mark set by the original film."
+        },
+        {
+            "id": 146,
+            "idiom": "Far cry from",
+            "meaning": "Very different from or vastly inferior to something else.",
+            "usage_example": "This tiny studio apartment is a far cry from the farmhouse she grew up in."
+        },
+        {
+            "id": 147,
+            "idiom": "Feather in one's cap",
+            "meaning": "An achievement to be proud of.",
+            "usage_example": "Landing the keynote slot at the conference was a real feather in her cap."
+        },
+        {
+            "id": 148,
+            "idiom": "Fed up to the back teeth",
+            "meaning": "Thoroughly tired and exasperated with something.",
+            "usage_example": "Commuters are fed up to the back teeth with unannounced train delays."
+        },
+        {
+            "id": 149,
+            "idiom": "Feel under the weather",
+            "meaning": "To feel slightly ill or unwell.",
+            "usage_example": "I'm feeling a bit under the weather today, so I'll work from home."
+        },
+        {
+            "id": 150,
+            "idiom": "Few and far between",
+            "meaning": "Rare and occurring infrequently.",
+            "usage_example": "Sunny afternoons in November are few and far between on this coast."
+        },
+        {
+            "id": 151,
+            "idiom": "Fifth wheel",
+            "meaning": "An unnecessary or awkward extra person in a social situation.",
+            "usage_example": "Going to dinner with two newlywed couples made him feel like a fifth wheel."
+        },
+        {
+            "id": 152,
+            "idiom": "Fight fire with fire",
+            "meaning": "To respond to an attack or tactic using the same forceful method.",
+            "usage_example": "When the rival slashed prices aggressively, they fought fire with fire with a flash sale."
+        },
+        {
+            "id": 153,
+            "idiom": "Find one's feet",
+            "meaning": "To become confident and comfortable in a new environment.",
+            "usage_example": "It took a couple of months at the hospital for the resident to find her feet."
+        },
+        {
+            "id": 154,
+            "idiom": "Fine-tooth comb",
+            "meaning": "Extreme thoroughness and attention to detail when inspecting something.",
+            "usage_example": "The legal team went over the lease with a fine-tooth comb."
+        },
+        {
+            "id": 155,
+            "idiom": "Fish out of water",
+            "meaning": "Someone who feels awkward and uncomfortable in unfamiliar surroundings.",
+            "usage_example": "At the formal yacht club brunch, the backpacker felt like a fish out of water."
+        },
+        {
+            "id": 156,
+            "idiom": "Fit as a fiddle",
+            "meaning": "In excellent physical health and energy.",
+            "usage_example": "At eighty-two, my uncle still cycles ten miles daily and is fit as a fiddle."
+        },
+        {
+            "id": 157,
+            "idiom": "Flash in the pan",
+            "meaning": "A sudden success that quickly fades and is never repeated.",
+            "usage_example": "Critics wondered if the viral song was a flash in the pan or the start of a real career."
+        },
+        {
+            "id": 158,
+            "idiom": "Fly by the seat of one's pants",
+            "meaning": "To improvise without a concrete plan or prior preparation.",
+            "usage_example": "With the slide deck corrupted, she flew by the seat of her pants and nailed the pitch."
+        },
+        {
+            "id": 159,
+            "idiom": "Fly off the handle",
+            "meaning": "To lose one's temper suddenly and uncontrollably.",
+            "usage_example": "He flew off the handle over a tiny typo in the newsletter."
+        },
+        {
+            "id": 160,
+            "idiom": "Fly on the wall",
+            "meaning": "An unseen observer of a private conversation or event.",
+            "usage_example": "I would have loved to be a fly on the wall during the judges' deliberation."
+        },
+        {
+            "id": 161,
+            "idiom": "Food for thought",
+            "meaning": "Something that prompts serious reflection or careful consideration.",
+            "usage_example": "Her lecture on urban heat islands gave the city planners plenty of food for thought."
+        },
+        {
+            "id": 162,
+            "idiom": "Foot the bill",
+            "meaning": "To pay the entire cost of something, often reluctantly.",
+            "usage_example": "Taxpayers ended up footing the bill for the stadium repairs."
+        },
+        {
+            "id": 163,
+            "idiom": "For a song",
+            "meaning": "At a remarkably low price.",
+            "usage_example": "They picked up a solid oak dining table at the auction for a song."
+        },
+        {
+            "id": 164,
+            "idiom": "Forbidden fruit",
+            "meaning": "Something desirable precisely because it is off-limits.",
+            "usage_example": "Telling teenagers not to read a banned novel only turns it into forbidden fruit."
+        },
+        {
+            "id": 165,
+            "idiom": "From rags to riches",
+            "meaning": "Rising from extreme poverty to great wealth.",
+            "usage_example": "Her biography traces a classic journey from rags to riches."
+        },
+        {
+            "id": 166,
+            "idiom": "From scratch",
+            "meaning": "Starting from the very beginning with raw ingredients or basic materials.",
+            "usage_example": "He baked the sourdough and simmered the tomato sauce entirely from scratch."
+        },
+        {
+            "id": 167,
+            "idiom": "From the horse's mouth",
+            "meaning": "Directly from the most authoritative or original source.",
+            "usage_example": "I heard the merger is official—straight from the horse's mouth."
+        },
+        {
+            "id": 168,
+            "idiom": "Full of hot air",
+            "meaning": "Full of empty boasts, exaggeration, or nonsense.",
+            "usage_example": "Ignore his grand promises; the politician is full of hot air."
+        },
+        {
+            "id": 169,
+            "idiom": "Gain ground",
+            "meaning": "To make steady progress or become more widely accepted.",
+            "usage_example": "Solar microgrids are rapidly gaining ground in rural regions."
+        },
+        {
+            "id": 170,
+            "idiom": "Game changer",
+            "meaning": "An event, idea, or innovation that radically alters a situation.",
+            "usage_example": "Solid-state batteries could be a game changer for electric aviation."
+        },
+        {
+            "id": 171,
+            "idiom": "Get a grip",
+            "meaning": "To regain self-control and composure.",
+            "usage_example": "Take a deep breath, get a grip, and let's solve this systematically."
+        },
+        {
+            "id": 172,
+            "idiom": "Get a head start",
+            "meaning": "To begin earlier than others and gain an advantage.",
+            "usage_example": "We left at 5 a.m. to get a head start on holiday traffic."
+        },
+        {
+            "id": 173,
+            "idiom": "Get a second wind",
+            "meaning": "To recover energy and stamina after feeling exhausted.",
+            "usage_example": "Around mile eighteen, the runner got a second wind and sped up."
+        },
+        {
+            "id": 174,
+            "idiom": "Get bent out of shape",
+            "meaning": "To become needlessly angry or upset.",
+            "usage_example": "Don't get bent out of shape over a seating mix-up."
+        },
+        {
+            "id": 175,
+            "idiom": "Get down to brass tacks",
+            "meaning": "To focus on the essential, practical facts of a matter.",
+            "usage_example": "Now that introductions are done, let's get down to brass tacks on pricing."
+        },
+        {
+            "id": 176,
+            "idiom": "Get in on the ground floor",
+            "meaning": "To join a venture at its earliest stage before it grows.",
+            "usage_example": "Early employees got in on the ground floor of the robotics boom."
+        },
+        {
+            "id": 177,
+            "idiom": "Get off on the wrong foot",
+            "meaning": "To begin a relationship or project poorly.",
+            "usage_example": "Arriving twenty minutes late caused us to get off on the wrong foot with the client."
+        },
+        {
+            "id": 178,
+            "idiom": "Get off someone's back",
+            "meaning": "To stop nagging, criticizing, or pressuring someone.",
+            "usage_example": "Once I submitted the expense report, accounting finally got off my back."
+        },
+        {
+            "id": 179,
+            "idiom": "Get one's ducks in a row",
+            "meaning": "To organize all details thoroughly before taking action.",
+            "usage_example": "Let's get our ducks in a row before presenting to the licensing board."
+        },
+        {
+            "id": 180,
+            "idiom": "Get out of hand",
+            "meaning": "To spiral beyond control.",
+            "usage_example": "What started as a quiet backyard barbecue quickly got out of hand."
+        },
+        {
+            "id": 181,
+            "idiom": "Get over it",
+            "meaning": "To accept an unpleasant reality and move forward.",
+            "usage_example": "The referee made a bad call, so let's get over it and play the next set."
+        },
+        {
+            "id": 182,
+            "idiom": "Get the ball rolling",
+            "meaning": "To initiate a process or activity.",
+            "usage_example": "I'll draft the agenda tonight to get the ball rolling."
+        },
+        {
+            "id": 183,
+            "idiom": "Get the hang of",
+            "meaning": "To learn the knack or technique of doing something well.",
+            "usage_example": "Stick with pottery for a few sessions and you'll get the hang of centering clay."
+        },
+        {
+            "id": 184,
+            "idiom": "Get the picture",
+            "meaning": "To understand a situation, especially an unspoken implication.",
+            "usage_example": "After three canceled lunches in a row, he finally got the picture."
+        },
+        {
+            "id": 185,
+            "idiom": "Get the short end of the stick",
+            "meaning": "To receive the unfair or less advantageous share of a deal.",
+            "usage_example": "Night-shift workers felt they got the short end of the stick on holiday bonuses."
+        },
+        {
+            "id": 186,
+            "idiom": "Get the show on the road",
+            "meaning": "To begin a planned journey, event, or project.",
+            "usage_example": "Everyone is packed and fueled—let's get the show on the road!"
+        },
+        {
+            "id": 187,
+            "idiom": "Get up on the wrong side of the bed",
+            "meaning": "To start the day in an unusually irritable mood.",
+            "usage_example": "Watch out for Sam today; he definitely got up on the wrong side of the bed."
+        },
+        {
+            "id": 188,
+            "idiom": "Get wind of",
+            "meaning": "To hear a rumor or secret piece of information.",
+            "usage_example": "Reporters got wind of the buyout hours before the press release."
+        },
+        {
+            "id": 189,
+            "idiom": "Get your act together",
+            "meaning": "To organize yourself and start behaving responsibly.",
+            "usage_example": "If we don't get our act together before finals, our GPA will tank."
+        },
+        {
+            "id": 190,
+            "idiom": "Give a piece of one's mind",
+            "meaning": "To scold or speak frankly to someone out of anger.",
+            "usage_example": "She marched to the counter to give the rude attendant a piece of her mind."
+        },
+        {
+            "id": 191,
+            "idiom": "Give it a shot",
+            "meaning": "To attempt something, even without certainty of success.",
+            "usage_example": "I've never tried rock climbing before, but I'll give it a shot."
+        },
+        {
+            "id": 192,
+            "idiom": "Give someone the benefit of the doubt",
+            "meaning": "To assume someone's innocence or good intentions despite uncertainty.",
+            "usage_example": "He missed the call, so I'll give him the benefit of the doubt and assume his battery died."
+        },
+        {
+            "id": 193,
+            "idiom": "Give the green light",
+            "meaning": "To grant official permission to proceed.",
+            "usage_example": "City hall finally gave the green light for the new pedestrian bridge."
+        },
+        {
+            "id": 194,
+            "idiom": "Give up the ghost",
+            "meaning": "To stop working permanently or die.",
+            "usage_example": "The twenty-year-old refrigerator finally gave up the ghost during a heatwave."
+        },
+        {
+            "id": 195,
+            "idiom": "Glass ceiling",
+            "meaning": "An unspoken barrier preventing qualified individuals from reaching top leadership roles.",
+            "usage_example": "Her appointment as chief architect shattered a decades-old glass ceiling at the firm."
+        },
+        {
+            "id": 196,
+            "idiom": "Go against the grain",
+            "meaning": "To act contrary to conventional wisdom or one's natural inclination.",
+            "usage_example": "Charging customers upfront went against the grain of the local market."
+        },
+        {
+            "id": 197,
+            "idiom": "Go back to the well",
+            "meaning": "To rely repeatedly on a source or strategy that has worked before.",
+            "usage_example": "Rather than inventing a fresh storyline, the studio went back to the well with another remake."
+        },
+        {
+            "id": 198,
+            "idiom": "Go broke",
+            "meaning": "To lose all one's money and become bankrupt.",
+            "usage_example": "Overspending on flashy billboards nearly made the boutique go broke."
+        },
+        {
+            "id": 199,
+            "idiom": "Go down in flames",
+            "meaning": "To fail spectacularly and completely.",
+            "usage_example": "The rushed software rollout went down in flames within an hour."
+        },
+        {
+            "id": 200,
+            "idiom": "Go out on a limb",
+            "meaning": "To take a risk by expressing an unpopular opinion or backing an uncertain effort.",
+            "usage_example": "I'll go out on a limb and predict the underdog wins in overtime."
+        },
+        {
+            "id": 201,
+            "idiom": "Go the extra mile",
+            "meaning": "To make a special effort beyond what is required.",
+            "usage_example": "Our librarian always goes the extra mile to track down obscure archival books."
+        },
+        {
+            "id": 202,
+            "idiom": "Go through the motions",
+            "meaning": "To perform an activity mechanically without genuine enthusiasm.",
+            "usage_example": "After announcing his retirement, he was merely going through the motions."
+        },
+        {
+            "id": 203,
+            "idiom": "Go to the dogs",
+            "meaning": "To deteriorate drastically in quality or standards.",
+            "usage_example": "Locals complained the historic boardwalk had gone to the dogs since funding dried up."
+        },
+        {
+            "id": 204,
+            "idiom": "Go with the flow",
+            "meaning": "To adapt calmly to circumstances rather than resisting them.",
+            "usage_example": "When the ferry schedule shifted, we decided to go with the flow and explore the harbor."
+        },
+        {
+            "id": 205,
+            "idiom": "Golden handshake",
+            "meaning": "A generous financial package given to a departing senior executive.",
+            "usage_example": "Shareholders protested the outgoing CEO's massive golden handshake."
+        },
+        {
+            "id": 206,
+            "idiom": "Golden opportunity",
+            "meaning": "An exceptionally favorable chance that should not be missed.",
+            "usage_example": "Studying abroad on a full grant was a golden opportunity."
+        },
+        {
+            "id": 207,
+            "idiom": "Good Samaritan",
+            "meaning": "A compassionate stranger who helps someone in distress.",
+            "usage_example": "A Good Samaritan stopped in the pouring rain to help change our flat tire."
+        },
+        {
+            "id": 208,
+            "idiom": "Grasp at straws",
+            "meaning": "To make desperate, futile attempts when facing defeat.",
+            "usage_example": "Blaming the weather for poor test scores sounded like grasping at straws."
+        },
+        {
+            "id": 209,
+            "idiom": "Grass is always greener on the other side",
+            "meaning": "Other people's circumstances always appear better than one's own.",
+            "usage_example": "City dwellers envy farm life and farmers envy city convenience—the grass is always greener on the other side."
+        },
+        {
+            "id": 210,
+            "idiom": "Gray area",
+            "meaning": "An unclear situation that does not fit neatly into strict rules or categories.",
+            "usage_example": "Using borrowed melodies in remixes often falls into a legal gray area."
+        },
+        {
+            "id": 211,
+            "idiom": "Green around the gills",
+            "meaning": "Looking pale and nauseous.",
+            "usage_example": "Ten minutes after leaving the harbor, half the passengers looked green around the gills."
+        },
+        {
+            "id": 212,
+            "idiom": "Green thumb",
+            "meaning": "A natural talent for growing plants and gardening.",
+            "usage_example": "With her green thumb, even neglected orchids bloom twice a year."
+        },
+        {
+            "id": 213,
+            "idiom": "Grind to a halt",
+            "meaning": "To slow down gradually and stop completely.",
+            "usage_example": "Heavy snowfall caused highway traffic to grind to a halt."
+        },
+        {
+            "id": 214,
+            "idiom": "Haste makes waste",
+            "meaning": "Rushing through a task leads to mistakes that cost more time later.",
+            "usage_example": "Double-check the measurements before cutting the timber—haste makes waste."
+        },
+        {
+            "id": 215,
+            "idiom": "Hat in hand",
+            "meaning": "Approaching someone humbly to ask for a favor or forgiveness.",
+            "usage_example": "After declining their partnership earlier, he returned hat in hand to request a loan."
+        },
+        {
+            "id": 216,
+            "idiom": "Have a blast",
+            "meaning": "To have an extraordinarily enjoyable time.",
+            "usage_example": "The kids had a blast building sandcastles all afternoon."
+        },
+        {
+            "id": 217,
+            "idiom": "Have a change of pace",
+            "meaning": "To switch to a different routine for refreshment.",
+            "usage_example": "Taking up watercolor painting gave the surgeon a welcome change of pace."
+        },
+        {
+            "id": 218,
+            "idiom": "Have a soft spot for",
+            "meaning": "To feel particular fondness or leniency toward someone or something.",
+            "usage_example": "The strict coach secretly had a soft spot for stray dogs."
+        },
+        {
+            "id": 219,
+            "idiom": "Have an axe to grind",
+            "meaning": "To have a private grievance or selfish motive behind one's arguments.",
+            "usage_example": "Take his review with caution—he has an axe to grind with the restaurant's owner."
+        },
+        {
+            "id": 220,
+            "idiom": "Have bigger fish to fry",
+            "meaning": "To have more important matters requiring attention.",
+            "usage_example": "She ignored the petty complaint because she had bigger fish to fry."
+        },
+        {
+            "id": 221,
+            "idiom": "Have one's head in the clouds",
+            "meaning": "To be lost in daydreams and out of touch with practical reality.",
+            "usage_example": "He always has his head in the clouds during budget meetings."
+        },
+        {
+            "id": 222,
+            "idiom": "Have skin in the game",
+            "meaning": "To have a personal financial or reputational stake in an outcome.",
+            "usage_example": "Advisors make sharper recommendations when they have skin in the game."
+        },
+        {
+            "id": 223,
+            "idiom": "Have the upper hand",
+            "meaning": "To hold a decisive advantage over a rival.",
+            "usage_example": "With two extra days of rest, the home team had the upper hand."
+        },
+        {
+            "id": 224,
+            "idiom": "Head over heels",
+            "meaning": "Deeply and completely in love.",
+            "usage_example": "Within three months of meeting, they were head over heels for each other."
+        },
+        {
+            "id": 225,
+            "idiom": "Head start",
+            "meaning": "An advantageous early beginning.",
+            "usage_example": "Learning basic Spanish before moving to Madrid gave him a huge head start."
+        },
+        {
+            "id": 226,
+            "idiom": "Hear it through the grapevine",
+            "meaning": "To learn news informally through gossip or word of mouth.",
+            "usage_example": "I heard through the grapevine that the bakery is opening a second branch."
+        },
+        {
+            "id": 227,
+            "idiom": "Heart of gold",
+            "meaning": "An extraordinarily kind and generous nature.",
+            "usage_example": "He looks gruff, yet everyone in the building knows he has a heart of gold."
+        },
+        {
+            "id": 228,
+            "idiom": "Heart-to-heart",
+            "meaning": "A sincere, intimate, and candid conversation.",
+            "usage_example": "Mother and daughter sat on the porch for a long-overdue heart-to-heart."
+        },
+        {
+            "id": 229,
+            "idiom": "Heavy lies the crown",
+            "meaning": "Leadership brings weighty responsibilities and constant pressure.",
+            "usage_example": "After taking over as principal, she quickly realized how heavy lies the crown."
+        },
+        {
+            "id": 230,
+            "idiom": "High and dry",
+            "meaning": "Left stranded without help or resources.",
+            "usage_example": "When the tour operator canceled mid-trip, twenty travelers were left high and dry."
+        },
+        {
+            "id": 231,
+            "idiom": "High time",
+            "meaning": "Past the appropriate time for something to happen.",
+            "usage_example": "It's high time we replaced the worn-out tires on the delivery van."
+        },
+        {
+            "id": 232,
+            "idiom": "Hit a snag",
+            "meaning": "To encounter an unexpected obstacle or delay.",
+            "usage_example": "Renovations hit a snag when electricians found outdated wiring behind the drywall."
+        },
+        {
+            "id": 233,
+            "idiom": "Hit below the belt",
+            "meaning": "To make an unfair, cruel, or unsportsmanlike remark or attack.",
+            "usage_example": "Bringing up his divorce during a policy debate was hitting below the belt."
+        },
+        {
+            "id": 234,
+            "idiom": "Hit the books",
+            "meaning": "To study diligently and intensively.",
+            "usage_example": "With midterms next week, I need to hit the books all weekend."
+        },
+        {
+            "id": 235,
+            "idiom": "Hit the ground running",
+            "meaning": "To begin a new role or project energetically and effectively right away.",
+            "usage_example": "Because she already knew the codebase, she hit the ground running on day one."
+        },
+        {
+            "id": 236,
+            "idiom": "Hit the hay",
+            "meaning": "To go to bed and sleep.",
+            "usage_example": "After a twelve-hour hike, everyone was eager to hit the hay."
+        },
+        {
+            "id": 237,
+            "idiom": "Hit the jackpot",
+            "meaning": "To achieve sudden, extraordinary luck or financial success.",
+            "usage_example": "Finding an original first edition at a yard sale meant he hit the jackpot."
+        },
+        {
+            "id": 238,
+            "idiom": "Hit the nail on the head",
+            "meaning": "To identify the exact truth or root cause of an issue.",
+            "usage_example": "Your diagnosis of the bottleneck hit the nail on the head."
+        },
+        {
+            "id": 239,
+            "idiom": "Hit the road",
+            "meaning": "To begin a journey or depart.",
+            "usage_example": "Let's load the trunk and hit the road before rush hour starts."
+        },
+        {
+            "id": 240,
+            "idiom": "Hit the roof",
+            "meaning": "To erupt in sudden, intense anger.",
+            "usage_example": "My landlord will hit the roof if he sees the cracked patio tiles."
+        },
+        {
+            "id": 241,
+            "idiom": "Hit the sack",
+            "meaning": "To go to sleep.",
+            "usage_example": "It's past midnight—time to hit the sack."
+        },
+        {
+            "id": 242,
+            "idiom": "Hold all the aces",
+            "meaning": "To possess all the decisive advantages in a negotiation or contest.",
+            "usage_example": "With three competing job offers in hand, she held all the aces."
+        },
+        {
+            "id": 243,
+            "idiom": "Hold one's horses",
+            "meaning": "To pause, slow down, and be patient.",
+            "usage_example": "Hold your horses—we haven't even verified the shipping address yet!"
+        },
+        {
+            "id": 244,
+            "idiom": "Hold the fort",
+            "meaning": "To manage responsibilities temporarily while someone else is away.",
+            "usage_example": "Could you hold the fort at the front desk while I run to the post office?"
+        },
+        {
+            "id": 245,
+            "idiom": "Hold water",
+            "meaning": "To remain logical, sound, and valid under scrutiny.",
+            "usage_example": "His alibi didn't hold water once security footage was reviewed."
+        },
+        {
+            "id": 246,
+            "idiom": "Hold your tongue",
+            "meaning": "To remain silent and refrain from speaking.",
+            "usage_example": "She wanted to argue, but wisdom told her to hold her tongue."
+        },
+        {
+            "id": 247,
+            "idiom": "Hook, line, and sinker",
+            "meaning": "Completely and without the slightest suspicion.",
+            "usage_example": "He fell for the April Fools' headline hook, line, and sinker."
+        },
+        {
+            "id": 248,
+            "idiom": "Hot potato",
+            "meaning": "A controversial issue that nobody wants to handle.",
+            "usage_example": "Zoning reform became a political hot potato ahead of the election."
+        },
+        {
+            "id": 249,
+            "idiom": "House of cards",
+            "meaning": "A fragile system or plan likely to collapse easily.",
+            "usage_example": "Their entire financing scheme turned out to be a house of cards."
+        },
+        {
+            "id": 250,
+            "idiom": "Icing on the cake",
+            "meaning": "An extra bonus that makes an already great situation even better.",
+            "usage_example": "Getting promoted was thrilling, and the corner office was the icing on the cake."
+        },
+        {
+            "id": 251,
+            "idiom": "In a nutshell",
+            "meaning": "Summarized briefly and concisely.",
+            "usage_example": "In a nutshell, we need lower overhead and faster turnaround."
+        },
+        {
+            "id": 252,
+            "idiom": "In a pickle",
+            "meaning": "In an awkward, troublesome predicament.",
+            "usage_example": "Locking both sets of keys inside the rental car put us in a real pickle."
+        },
+        {
+            "id": 253,
+            "idiom": "In black and white",
+            "meaning": "Written down clearly and unambiguously, or viewed in overly rigid extremes.",
+            "usage_example": "Make sure the warranty terms are in black and white before paying."
+        },
+        {
+            "id": 254,
+            "idiom": "In cold blood",
+            "meaning": "Deliberately, ruthlessly, and without emotion.",
+            "usage_example": "The detective noted the heist had been planned in cold blood."
+        },
+        {
+            "id": 255,
+            "idiom": "In deep water",
+            "meaning": "In serious trouble or a difficult predicament.",
+            "usage_example": "Missing two consecutive tax filings landed the firm in deep water."
+        },
+        {
+            "id": 256,
+            "idiom": "In hot water",
+            "meaning": "In trouble, typically with someone in authority.",
+            "usage_example": "Sharing confidential client slides landed the associate in hot water."
+        },
+        {
+            "id": 257,
+            "idiom": "In limbo",
+            "meaning": "In an uncertain intermediate state awaiting a decision.",
+            "usage_example": "While the visa application is under review, her travel plans remain in limbo."
+        },
+        {
+            "id": 258,
+            "idiom": "In one ear and out the other",
+            "meaning": "Heard briefly and immediately forgotten or ignored.",
+            "usage_example": "Reminders to turn off the porch light go in one ear and out the other."
+        },
+        {
+            "id": 259,
+            "idiom": "In seventh heaven",
+            "meaning": "In a state of pure bliss and delight.",
+            "usage_example": "Surrounded by vintage vinyl records, Marco was in seventh heaven."
+        },
+        {
+            "id": 260,
+            "idiom": "In the blink of an eye",
+            "meaning": "Happening almost instantaneously.",
+            "usage_example": "The summer holidays seemed to pass in the blink of an eye."
+        },
+        {
+            "id": 261,
+            "idiom": "In the driver's seat",
+            "meaning": "In a position of control and authority.",
+            "usage_example": "Owning the patent puts the small lab firmly in the driver's seat."
+        },
+        {
+            "id": 262,
+            "idiom": "In the heat of the moment",
+            "meaning": "Acting impulsively under intense emotion without thinking clearly.",
+            "usage_example": "She regretted the harsh words spoken in the heat of the moment."
+        },
+        {
+            "id": 263,
+            "idiom": "In the limelight",
+            "meaning": "At the center of public attention and admiration.",
+            "usage_example": "After winning gold, the young gymnast found herself constantly in the limelight."
+        },
+        {
+            "id": 264,
+            "idiom": "In the long run",
+            "meaning": "Over an extended period of time in the future.",
+            "usage_example": "Buying durable boots costs more today, yet saves money in the long run."
+        },
+        {
+            "id": 265,
+            "idiom": "In the loop",
+            "meaning": "Kept informed about ongoing developments or decisions.",
+            "usage_example": "Please copy me on the emails so I stay in the loop."
+        },
+        {
+            "id": 266,
+            "idiom": "In the nick of time",
+            "meaning": "Just before it is too late.",
+            "usage_example": "The paramedics arrived in the nick of time to assist the hiker."
+        },
+        {
+            "id": 267,
+            "idiom": "In the red",
+            "meaning": "Operating at a financial loss or owing money.",
+            "usage_example": "Two slow winter seasons left the resort deep in the red."
+        },
+        {
+            "id": 268,
+            "idiom": "In the same breath",
+            "meaning": "Said immediately alongside another statement, often highlighting a contradiction.",
+            "usage_example": "He praised frugality and, in the same breath, ordered a luxury sedan."
+        },
+        {
+            "id": 269,
+            "idiom": "In the pipeline",
+            "meaning": "Currently in development or planned for future release.",
+            "usage_example": "Three new electric scooter models are already in the pipeline."
+        },
+        {
+            "id": 270,
+            "idiom": "In hot pursuit",
+            "meaning": "Chasing someone or something closely and energetically.",
+            "usage_example": "The coast guard cutter sped off in hot pursuit of the smuggling boat."
+        },
+        {
+            "id": 271,
+            "idiom": "Iron out the kinks",
+            "meaning": "To resolve minor flaws or operational problems.",
+            "usage_example": "We ran a soft opening for two weeks to iron out the kinks in the kitchen."
+        },
+        {
+            "id": 272,
+            "idiom": "It takes two to tango",
+            "meaning": "Both parties share responsibility for a situation or conflict.",
+            "usage_example": "Don't place all the blame on her—it takes two to tango."
+        },
+        {
+            "id": 273,
+            "idiom": "Itchy feet",
+            "meaning": "A strong urge to travel or move to a new place.",
+            "usage_example": "After two years in the same town, he always starts getting itchy feet."
+        },
+        {
+            "id": 274,
+            "idiom": "Ivory tower",
+            "meaning": "A state of privileged seclusion detached from practical, everyday realities.",
+            "usage_example": "Critics accused the theorists of designing policies from an ivory tower."
+        },
+        {
+            "id": 275,
+            "idiom": "Jack of all trades",
+            "meaning": "Someone skilled at many different tasks rather than specializing deeply in one.",
+            "usage_example": "On a small film crew, being a jack of all trades is invaluable."
+        },
+        {
+            "id": 276,
+            "idiom": "Jekyll and Hyde",
+            "meaning": "Someone whose personality shifts drastically between pleasant and unpleasant extremes.",
+            "usage_example": "He has a Jekyll and Hyde temperament—charming with clients, harsh with staff."
+        },
+        {
+            "id": 277,
+            "idiom": "Jump on the bandwagon",
+            "meaning": "To adopt a popular trend or activity after it gains momentum.",
+            "usage_example": "Once artisanal matcha went viral, every cafe jumped on the bandwagon."
+        },
+        {
+            "id": 278,
+            "idiom": "Jump the gun",
+            "meaning": "To act prematurely before the proper time or signal.",
+            "usage_example": "Announcing the hire before signing the contract was jumping the gun."
+        },
+        {
+            "id": 279,
+            "idiom": "Jump through hoops",
+            "meaning": "To endure complicated, tedious procedures to achieve a goal.",
+            "usage_example": "Small businesses had to jump through hoops just to renew a parking permit."
+        },
+        {
+            "id": 280,
+            "idiom": "Keep a low profile",
+            "meaning": "To avoid attracting attention or publicity.",
+            "usage_example": "Following the press frenzy, the actor chose to keep a low profile in Vermont."
+        },
+        {
+            "id": 281,
+            "idiom": "Keep a straight face",
+            "meaning": "To refrain from laughing or smiling during an amusing moment.",
+            "usage_example": "It was impossible to keep a straight face when the parrot interrupted the speech."
+        },
+        {
+            "id": 282,
+            "idiom": "Keep an eye on",
+            "meaning": "To watch over or monitor someone or something carefully.",
+            "usage_example": "Could you keep an eye on the soup while I answer the door?"
+        },
+        {
+            "id": 283,
+            "idiom": "Keep at arm's length",
+            "meaning": "To maintain emotional or professional distance from someone.",
+            "usage_example": "She remained polite yet kept the pushy salesperson at arm's length."
+        },
+        {
+            "id": 284,
+            "idiom": "Keep at bay",
+            "meaning": "To prevent something harmful or unpleasant from getting closer.",
+            "usage_example": "Daily brisk walks help keep winter sluggishness at bay."
+        },
+        {
+            "id": 285,
+            "idiom": "Keep one's chin up",
+            "meaning": "To stay cheerful and resilient despite setbacks.",
+            "usage_example": "Keep your chin up—one rejected manuscript doesn't define your writing career."
+        },
+        {
+            "id": 286,
+            "idiom": "Keep one's fingers crossed",
+            "meaning": "To hope strongly for good luck or a positive outcome.",
+            "usage_example": "We're keeping our fingers crossed that the outdoor ceremony stays dry."
+        },
+        {
+            "id": 287,
+            "idiom": "Keep one's head above water",
+            "meaning": "To barely manage to survive financially or cope with heavy demands.",
+            "usage_example": "With tuition and rent rising, he worked two shifts just to keep his head above water."
+        },
+        {
+            "id": 288,
+            "idiom": "Keep one's powder dry",
+            "meaning": "To remain cautious and prepared before taking decisive action.",
+            "usage_example": "Value investors preferred to keep their powder dry until the market stabilized."
+        },
+        {
+            "id": 289,
+            "idiom": "Keep one's shirt on",
+            "meaning": "To stay calm and avoid losing patience.",
+            "usage_example": "Keep your shirt on—the printer is warming up and your report will be ready in a minute."
+        },
+        {
+            "id": 290,
+            "idiom": "Keep someone posted",
+            "meaning": "To continue updating someone as new information arrives.",
+            "usage_example": "Keep me posted on your flight status so I know when to pick you up."
+        },
+        {
+            "id": 291,
+            "idiom": "Keep the ball rolling",
+            "meaning": "To maintain momentum in an ongoing activity or discussion.",
+            "usage_example": "Weekly check-ins help keep the ball rolling on long-term projects."
+        },
+        {
+            "id": 292,
+            "idiom": "Keep the wolf from the door",
+            "meaning": "To earn just enough money to cover basic living necessities.",
+            "usage_example": "Freelance editing wasn't glamorous, but it kept the wolf from the door."
+        },
+        {
+            "id": 293,
+            "idiom": "Keep under wraps",
+            "meaning": "To keep information strictly secret until the right moment.",
+            "usage_example": "The studio kept the plot twist under wraps until opening night."
+        },
+        {
+            "id": 294,
+            "idiom": "Keep up with the Joneses",
+            "meaning": "To strive constantly to match the wealth or social status of one's peers.",
+            "usage_example": "Borrowing heavily for designer furniture just to keep up with the Joneses strained their budget."
+        },
+        {
+            "id": 295,
+            "idiom": "Keep your ear to the ground",
+            "meaning": "To stay alert for rumors, trends, or emerging opportunities.",
+            "usage_example": "Keep your ear to the ground for any openings in the environmental law division."
+        },
+        {
+            "id": 296,
+            "idiom": "Keep your eyes peeled",
+            "meaning": "To watch very carefully and attentively.",
+            "usage_example": "Keep your eyes peeled for the trailhead marker on the left side of the road."
+        },
+        {
+            "id": 297,
+            "idiom": "Kick the bucket",
+            "meaning": "An informal, lighthearted expression meaning to die.",
+            "usage_example": "Grandpa joked he wanted to visit Patagonia before he kicked the bucket."
+        },
+        {
+            "id": 298,
+            "idiom": "Kick the can down the road",
+            "meaning": "To postpone dealing with a difficult issue until later.",
+            "usage_example": "Delaying bridge repairs again simply kicks the can down the road."
+        },
+        {
+            "id": 299,
+            "idiom": "Kick the habit",
+            "meaning": "To permanently break an addiction or undesirable routine.",
+            "usage_example": "Replacing afternoon coffee with herbal tea helped him kick the habit."
+        },
+        {
+            "id": 300,
+            "idiom": "Kill two birds with one stone",
+            "meaning": "To accomplish two objectives with a single effort.",
+            "usage_example": "Biking to work kills two birds with one stone: I save on fuel and get my cardio in."
+        },
+        {
+            "id": 301,
+            "idiom": "Knee-jerk reaction",
+            "meaning": "An automatic, unthinking response to an event.",
+            "usage_example": "Banning smartphones overnight was a knee-jerk reaction that lacked clear enforcement."
+        },
+        {
+            "id": 302,
+            "idiom": "Knock on wood",
+            "meaning": "A superstitious phrase said to avoid tempting bad luck after noting good fortune.",
+            "usage_example": "Our van has run smoothly for five winters—knock on wood."
+        },
+        {
+            "id": 303,
+            "idiom": "Knock someone's socks off",
+            "meaning": "To amaze or thoroughly impress someone.",
+            "usage_example": "Her cello solo knocked the judges' socks off."
+        },
+        {
+            "id": 304,
+            "idiom": "Know the ropes",
+            "meaning": "To understand the detailed procedures and inner workings of a job or system.",
+            "usage_example": "Ask Priya for guidance; she's been here six years and knows the ropes."
+        },
+        {
+            "id": 305,
+            "idiom": "Labor of love",
+            "meaning": "Hard work undertaken out of passion rather than for profit.",
+            "usage_example": "Restoring the century-old wooden sailboat was a true labor of love."
+        },
+        {
+            "id": 306,
+            "idiom": "Lame duck",
+            "meaning": "An official or leader whose power has diminished because a successor is already chosen.",
+            "usage_example": "Little major legislation passes during a lame-duck session."
+        },
+        {
+            "id": 307,
+            "idiom": "Last straw",
+            "meaning": "The final minor annoyance that exhausts someone's patience.",
+            "usage_example": "Finding the office fridge unplugged again was the last straw."
+        },
+        {
+            "id": 308,
+            "idiom": "Laughing stock",
+            "meaning": "A person or group ridiculed publicly for a foolish blunder.",
+            "usage_example": "Misspelling the city's name on the welcome banner made the committee a laughing stock."
+        },
+        {
+            "id": 309,
+            "idiom": "Lay down the law",
+            "meaning": "To state rules firmly and authoritatively.",
+            "usage_example": "The camp director laid down the law about lights-out on the very first evening."
+        },
+        {
+            "id": 310,
+            "idiom": "Lead someone up the garden path",
+            "meaning": "To deceive or mislead someone deliberately.",
+            "usage_example": "The shady broker led several buyers up the garden path about the lot's zoning."
+        },
+        {
+            "id": 311,
+            "idiom": "Learn the hard way",
+            "meaning": "To gain wisdom through painful personal mistakes rather than advice.",
+            "usage_example": "He skipped backing up his thesis and learned the hard way when his drive crashed."
+        },
+        {
+            "id": 312,
+            "idiom": "Leave no stone unturned",
+            "meaning": "To search exhaustively or try every possible avenue.",
+            "usage_example": "Investigators left no stone unturned in tracing the missing ledger."
+        },
+        {
+            "id": 313,
+            "idiom": "Leave someone in the lurch",
+            "meaning": "To abandon someone in a difficult situation without help.",
+            "usage_example": "When the caterer canceled two hours before the wedding, we were left in the lurch."
+        },
+        {
+            "id": 314,
+            "idiom": "Lend an ear",
+            "meaning": "To listen sympathetically and attentively.",
+            "usage_example": "Whenever I feel overwhelmed, my sister is always willing to lend an ear."
+        },
+        {
+            "id": 315,
+            "idiom": "Let bygones be bygones",
+            "meaning": "To forgive past offenses and move on peacefully.",
+            "usage_example": "Life is too short for grudges—let's let bygones be bygones."
+        },
+        {
+            "id": 316,
+            "idiom": "Let off the hook",
+            "meaning": "To excuse someone from blame, punishment, or an obligation.",
+            "usage_example": "Because it was an honest first mistake, the officer let him off the hook with a warning."
+        },
+        {
+            "id": 317,
+            "idiom": "Let sleeping dogs lie",
+            "meaning": "To avoid stirring up an old conflict or sensitive issue.",
+            "usage_example": "The boundary dispute ended years ago; better to let sleeping dogs lie."
+        },
+        {
+            "id": 318,
+            "idiom": "Let the cat out of the bag",
+            "meaning": "To accidentally reveal a secret.",
+            "usage_example": "Marco let the cat out of the bag about the surprise retirement party."
+        },
+        {
+            "id": 319,
+            "idiom": "Let the chips fall where they may",
+            "meaning": "To proceed boldly and accept whatever consequences follow.",
+            "usage_example": "She published the audit honestly and decided to let the chips fall where they may."
+        },
+        {
+            "id": 320,
+            "idiom": "Let your hair down",
+            "meaning": "To relax and enjoy oneself freely without inhibitions.",
+            "usage_example": "After finals week, the whole study group went bowling to let their hair down."
+        },
+        {
+            "id": 321,
+            "idiom": "Level playing field",
+            "meaning": "A fair situation where every competitor has an equal chance.",
+            "usage_example": "Transparent bidding rules help guarantee a level playing field for small vendors."
+        },
+        {
+            "id": 322,
+            "idiom": "Like a bull in a china shop",
+            "meaning": "Moving or behaving clumsily in a delicate situation.",
+            "usage_example": "He handled the sensitive diplomatic talks like a bull in a china shop."
+        },
+        {
+            "id": 323,
+            "idiom": "Like a moth to a flame",
+            "meaning": "Irresistibly drawn to something exciting yet potentially harmful.",
+            "usage_example": "Speculators flocked to the risky scheme like moths to a flame."
+        },
+        {
+            "id": 324,
+            "idiom": "Like two peas in a pod",
+            "meaning": "Nearly identical in appearance, taste, or behavior.",
+            "usage_example": "The twins dress differently now, yet their humor is still like two peas in a pod."
+        },
+        {
+            "id": 325,
+            "idiom": "Like water off a duck's back",
+            "meaning": "Having no emotional effect whatsoever; easily shrugged off.",
+            "usage_example": "Unfair online comments rolled off the veteran coach like water off a duck's back."
+        },
+        {
+            "id": 326,
+            "idiom": "Lion's share",
+            "meaning": "The largest and most substantial portion of something.",
+            "usage_example": "Rent consumes the lion's share of most young professionals' monthly income."
+        },
+        {
+            "id": 327,
+            "idiom": "Lip service",
+            "meaning": "Insincere verbal support not backed by real action.",
+            "usage_example": "The company paid lip service to sustainability while expanding plastic packaging."
+        },
+        {
+            "id": 328,
+            "idiom": "Live and let live",
+            "meaning": "To tolerate other people's choices even when they differ from your own.",
+            "usage_example": "My neighbors paint their porch bright purple every spring, and I say live and let live."
+        },
+        {
+            "id": 329,
+            "idiom": "Live from hand to mouth",
+            "meaning": "To survive with barely enough money for immediate daily needs.",
+            "usage_example": "During his first winter in London, the playwright lived from hand to mouth."
+        },
+        {
+            "id": 330,
+            "idiom": "Lock, stock, and barrel",
+            "meaning": "Completely, including every single part or belonging.",
+            "usage_example": "The family sold the orchard lock, stock, and barrel and moved south."
+        },
+        {
+            "id": 331,
+            "idiom": "Long shot",
+            "meaning": "An attempt or guess with very slim odds of succeeding.",
+            "usage_example": "Applying for the fellowship without a PhD felt like a long shot, yet she won it."
+        },
+        {
+            "id": 332,
+            "idiom": "Look a gift horse in the mouth",
+            "meaning": "To criticize or find fault with something received for free.",
+            "usage_example": "The donated projector is slightly loud, but let's not look a gift horse in the mouth."
+        },
+        {
+            "id": 333,
+            "idiom": "Look before you leap",
+            "meaning": "Think carefully about possible risks before taking decisive action.",
+            "usage_example": "Inspect the foundation thoroughly before buying an old farmhouse—look before you leap."
+        },
+        {
+            "id": 334,
+            "idiom": "Look on the bright side",
+            "meaning": "To focus on the optimistic or hopeful aspects of a difficult situation.",
+            "usage_example": "Look on the bright side: the rain means we don't have to water the garden."
+        },
+        {
+            "id": 335,
+            "idiom": "Lose one's marbles",
+            "meaning": "To behave irrationally or appear to lose one's sanity.",
+            "usage_example": "When he bought three broken harpsichords in one week, we thought he'd lost his marbles."
+        },
+        {
+            "id": 336,
+            "idiom": "Lose one's touch",
+            "meaning": "To no longer possess a skill or knack one previously excelled at.",
+            "usage_example": "After missing four easy putts, the golfer muttered that he was losing his touch."
+        },
+        {
+            "id": 337,
+            "idiom": "Lose sight of",
+            "meaning": "To forget or overlook an important goal or truth.",
+            "usage_example": "In chasing metrics, don't lose sight of the actual people we serve."
+        },
+        {
+            "id": 338,
+            "idiom": "Lose the plot",
+            "meaning": "To become confused, irrational, or stray far from the main purpose.",
+            "usage_example": "By season six, the mystery series had completely lost the plot."
+        },
+        {
+            "id": 339,
+            "idiom": "Low-hanging fruit",
+            "meaning": "Easy tasks or gains that require minimal effort to capture.",
+            "usage_example": "Fixing broken checkout links was low-hanging fruit that lifted revenue immediately."
+        },
+        {
+            "id": 340,
+            "idiom": "Make a beeline for",
+            "meaning": "To head directly and rapidly toward a specific destination.",
+            "usage_example": "As soon as the buffet opened, the children made a beeline for the chocolate fountain."
+        },
+        {
+            "id": 341,
+            "idiom": "Make a long story short",
+            "meaning": "To summarize a lengthy narrative quickly.",
+            "usage_example": "To make a long story short, we missed the train and ended up riding a ferry instead."
+        },
+        {
+            "id": 342,
+            "idiom": "Make a mountain out of a molehill",
+            "meaning": "To exaggerate a trivial issue into a major crisis.",
+            "usage_example": "It's just a tiny scuff on the bumper—don't make a mountain out of a molehill."
+        },
+        {
+            "id": 343,
+            "idiom": "Make a scene",
+            "meaning": "To create an embarrassing public disturbance.",
+            "usage_example": "She lowered her voice because she didn't want to make a scene in the restaurant."
+        },
+        {
+            "id": 344,
+            "idiom": "Make ends meet",
+            "meaning": "To earn just enough money to cover regular living expenses.",
+            "usage_example": "Rising grocery costs made it harder for retirees to make ends meet."
+        },
+        {
+            "id": 345,
+            "idiom": "Make hay while the sun shines",
+            "meaning": "To take full advantage of favorable conditions while they last.",
+            "usage_example": "Tourism peaks in July, so local guides make hay while the sun shines."
+        },
+        {
+            "id": 346,
+            "idiom": "Make head or tail of",
+            "meaning": "To understand or decipher something confusing.",
+            "usage_example": "I stared at the assembly diagram for twenty minutes and couldn't make head or tail of it."
+        },
+        {
+            "id": 347,
+            "idiom": "Make no bones about",
+            "meaning": "To speak plainly and openly without hesitation or embarrassment.",
+            "usage_example": "He made no bones about his preference for working solo."
+        },
+        {
+            "id": 348,
+            "idiom": "Make one's blood boil",
+            "meaning": "To provoke intense anger or outrage.",
+            "usage_example": "Seeing litter dumped along the pristine riverbank made her blood boil."
+        },
+        {
+            "id": 349,
+            "idiom": "Make one's mark",
+            "meaning": "To achieve lasting recognition or influence in a field.",
+            "usage_example": "The young architect quickly made her mark with passive solar homes."
+        },
+        {
+            "id": 350,
+            "idiom": "Make peace with",
+            "meaning": "To accept an unpleasant reality or reconcile after a disagreement.",
+            "usage_example": "Over time, he made peace with the fact that his knee wouldn't handle marathons again."
+        },
+        {
+            "id": 351,
+            "idiom": "Make waves",
+            "meaning": "To disrupt the status quo or stir up controversy.",
+            "usage_example": "The newcomer wasn't afraid to make waves by questioning outdated billing habits."
+        },
+        {
+            "id": 352,
+            "idiom": "Method to one's madness",
+            "meaning": "A clever underlying logic behind seemingly bizarre behavior.",
+            "usage_example": "His cluttered desk looked chaotic, yet there was a method to his madness."
+        },
+        {
+            "id": 353,
+            "idiom": "Miss the boat",
+            "meaning": "To fail to seize an opportunity before it disappears.",
+            "usage_example": "Waiting for interest rates to drop further meant they missed the boat on the duplex."
+        },
+        {
+            "id": 354,
+            "idiom": "Money doesn't grow on trees",
+            "meaning": "Money is finite and requires hard work to earn.",
+            "usage_example": "Turn off the lights when you leave a room—money doesn't grow on trees."
+        },
+        {
+            "id": 355,
+            "idiom": "More than meets the eye",
+            "meaning": "Hidden complexity or deeper significance beneath surface appearances.",
+            "usage_example": "That quiet village bookshop has more than meets the eye—it houses a rare map archive."
+        },
+        {
+            "id": 356,
+            "idiom": "Move heaven and earth",
+            "meaning": "To exert every conceivable effort to accomplish something.",
+            "usage_example": "She moved heaven and earth to bring all four siblings together for their parents' anniversary."
+        },
+        {
+            "id": 357,
+            "idiom": "Move the goalposts",
+            "meaning": "To unfairly change the rules or criteria mid-process.",
+            "usage_example": "Just as we met the sales quota, headquarters moved the goalposts again."
+        },
+        {
+            "id": 358,
+            "idiom": "Music to one's ears",
+            "meaning": "Welcome news that brings immediate relief or joy.",
+            "usage_example": "Hearing the mechanic say the engine was undamaged was music to my ears."
+        },
+        {
+            "id": 359,
+            "idiom": "Needle in a haystack",
+            "meaning": "Something extraordinarily hard to find within a vast area.",
+            "usage_example": "Locating one mislabeled receipt in ten filing cabinets is finding a needle in a haystack."
+        },
+        {
+            "id": 360,
+            "idiom": "Nerves of steel",
+            "meaning": "Remarkable calmness and courage in high-pressure danger.",
+            "usage_example": "Landing the glider safely in crosswinds took nerves of steel."
+        },
+        {
+            "id": 361,
+            "idiom": "Nest egg",
+            "meaning": "A sum of money saved up for retirement or future security.",
+            "usage_example": "Consistent monthly contributions gradually built a comfortable nest egg."
+        },
+        {
+            "id": 362,
+            "idiom": "New lease on life",
+            "meaning": "Renewed energy, optimism, or opportunity after a setback or recovery.",
+            "usage_example": "After knee surgery and physical therapy, hiking gave him a new lease on life."
+        },
+        {
+            "id": 363,
+            "idiom": "Nine-to-five",
+            "meaning": "A standard daytime office job with fixed hours.",
+            "usage_example": "She left the corporate nine-to-five to open a neighborhood bakery."
+        },
+        {
+            "id": 364,
+            "idiom": "Nip it in the bud",
+            "meaning": "To stop a budding problem early before it grows worse.",
+            "usage_example": "Addressing the miscommunication immediately nipped the rumor in the bud."
+        },
+        {
+            "id": 365,
+            "idiom": "No dice",
+            "meaning": "Used to indicate refusal, failure, or lack of success.",
+            "usage_example": "I asked for an extension on the lease, but the landlord said no dice."
+        },
+        {
+            "id": 366,
+            "idiom": "No love lost",
+            "meaning": "Mutual dislike or hostility between two people or groups.",
+            "usage_example": "There is clearly no love lost between the two rival coaches."
+        },
+        {
+            "id": 367,
+            "idiom": "No pain, no gain",
+            "meaning": "Meaningful progress requires effort, discomfort, or sacrifice.",
+            "usage_example": "Sore legs after hill sprints just remind you: no pain, no gain."
+        },
+        {
+            "id": 368,
+            "idiom": "No spring chicken",
+            "meaning": "No longer young.",
+            "usage_example": "I'm no spring chicken anymore, so I stretch thoroughly before playing basketball."
+        },
+        {
+            "id": 369,
+            "idiom": "No strings attached",
+            "meaning": "Given freely without hidden conditions or obligations.",
+            "usage_example": "The community grant came with no strings attached."
+        },
+        {
+            "id": 370,
+            "idiom": "Not playing with a full deck",
+            "meaning": "Acting foolishly or lacking sound judgment.",
+            "usage_example": "Anyone who tries crossing that flooded ford in a hatchback isn't playing with a full deck."
+        },
+        {
+            "id": 371,
+            "idiom": "Not one's cup of tea",
+            "meaning": "Not suited to someone's personal taste or interest.",
+            "usage_example": "Opera isn't really my cup of tea, though I admire the singers' technique."
+        },
+        {
+            "id": 372,
+            "idiom": "Off the beaten track",
+            "meaning": "Located in a remote, quiet place rarely visited by crowds.",
+            "usage_example": "We prefer tiny mountain inns off the beaten track."
+        },
+        {
+            "id": 373,
+            "idiom": "Off the cuff",
+            "meaning": "Spoken or performed spontaneously without prior rehearsal.",
+            "usage_example": "Her off-the-cuff toast turned out to be the highlight of the reception."
+        },
+        {
+            "id": 374,
+            "idiom": "Off the hook",
+            "meaning": "Freed from blame, obligation, or a difficult predicament.",
+            "usage_example": "Finding the original signed invoice let the clerk off the hook."
+        },
+        {
+            "id": 375,
+            "idiom": "Off the record",
+            "meaning": "Spoken privately with the understanding it will not be published or officially attributed.",
+            "usage_example": "The spokesperson shared a few background details strictly off the record."
+        },
+        {
+            "id": 376,
+            "idiom": "Off the top of one's head",
+            "meaning": "Recalled immediately from memory without looking it up.",
+            "usage_example": "Off the top of my head, I'd estimate the hall seats about four hundred."
+        },
+        {
+            "id": 377,
+            "idiom": "Old habits die hard",
+            "meaning": "Long-established behaviors are very difficult to change.",
+            "usage_example": "Even after retiring, he still wakes up at 5:30 every morning—old habits die hard."
+        },
+        {
+            "id": 378,
+            "idiom": "Olive branch",
+            "meaning": "A gesture of goodwill offered to end a dispute and restore peace.",
+            "usage_example": "Inviting his estranged cousin to dinner was a sincere olive branch."
+        },
+        {
+            "id": 379,
+            "idiom": "On a roll",
+            "meaning": "Experiencing a sustained streak of success or good luck.",
+            "usage_example": "Having solved four puzzles in ten minutes, the escape-room team was on a roll."
+        },
+        {
+            "id": 380,
+            "idiom": "On a shoestring",
+            "meaning": "Operating with an extremely small budget.",
+            "usage_example": "The indie documentary was filmed on a shoestring over two summers."
+        },
+        {
+            "id": 381,
+            "idiom": "On edge",
+            "meaning": "Tense, nervous, or easily startled.",
+            "usage_example": "Waiting for the biopsy results kept the whole family on edge."
+        },
+        {
+            "id": 382,
+            "idiom": "On pins and needles",
+            "meaning": "In a state of anxious suspense while awaiting news.",
+            "usage_example": "We sat on pins and needles until the scholarship winners were announced."
+        },
+        {
+            "id": 383,
+            "idiom": "On the ball",
+            "meaning": "Alert, competent, and quick to respond effectively.",
+            "usage_example": "Our logistics coordinator is really on the ball—she rerouted the trucks before the storm hit."
+        },
+        {
+            "id": 384,
+            "idiom": "On the fence",
+            "meaning": "Undecided between two competing options or viewpoints.",
+            "usage_example": "Many voters remain on the fence about the transit tax proposal."
+        },
+        {
+            "id": 385,
+            "idiom": "On the house",
+            "meaning": "Provided free of charge by a restaurant or business.",
+            "usage_example": "Because we waited twenty minutes for a table, dessert was on the house."
+        },
+        {
+            "id": 386,
+            "idiom": "On the ropes",
+            "meaning": "Close to defeat, collapse, or exhaustion.",
+            "usage_example": "After three quarters of declining revenue, the retail chain was on the ropes."
+        },
+        {
+            "id": 387,
+            "idiom": "On the same page",
+            "meaning": "In agreement and sharing the same understanding.",
+            "usage_example": "Let's review the milestones once more so everyone is on the same page."
+        },
+        {
+            "id": 388,
+            "idiom": "On the tip of one's tongue",
+            "meaning": "Almost remembered, yet just out of reach verbally.",
+            "usage_example": "The actress's name is right on the tip of my tongue!"
+        },
+        {
+            "id": 389,
+            "idiom": "On thin ice",
+            "meaning": "In a precarious situation where one more misstep brings trouble.",
+            "usage_example": "Showing up late again put him on thin ice with the floor supervisor."
+        },
+        {
+            "id": 390,
+            "idiom": "Once in a blue moon",
+            "meaning": "Happening very rarely.",
+            "usage_example": "Once in a blue moon, snow actually blankets the coastal palm trees."
+        },
+        {
+            "id": 391,
+            "idiom": "One foot in the grave",
+            "meaning": "Extremely old, frail, or close to death (often used humorously).",
+            "usage_example": "Don't talk like you have one foot in the grave—you're only forty-five!"
+        },
+        {
+            "id": 392,
+            "idiom": "One-trick pony",
+            "meaning": "Someone or something capable of only a single skill or approach.",
+            "usage_example": "Critics dismissed the comedian as a one-trick pony until he delivered a dramatic role."
+        },
+        {
+            "id": 393,
+            "idiom": "Open secret",
+            "meaning": "Something supposedly confidential that almost everyone already knows.",
+            "usage_example": "His plan to run for mayor has been an open secret for months."
+        },
+        {
+            "id": 394,
+            "idiom": "Out of the blue",
+            "meaning": "Unexpectedly and without prior warning.",
+            "usage_example": "An old college roommate called out of the blue after twelve years."
+        },
+        {
+            "id": 395,
+            "idiom": "Out of the frying pan and into the fire",
+            "meaning": "Escaping a bad situation only to land in an even worse one.",
+            "usage_example": "Quitting a stressful firm to join an unfunded startup felt like jumping out of the frying pan and into the fire."
+        },
+        {
+            "id": 396,
+            "idiom": "Out of the loop",
+            "meaning": "Unaware of recent developments or excluded from information.",
+            "usage_example": "Being away on field research left him out of the loop on office changes."
+        },
+        {
+            "id": 397,
+            "idiom": "Out of the question",
+            "meaning": "Completely impossible or unacceptable.",
+            "usage_example": "Driving through the mountain pass during a blizzard is out of the question."
+        },
+        {
+            "id": 398,
+            "idiom": "Out of the woods",
+            "meaning": "Safe from the worst danger or difficulty.",
+            "usage_example": "The patient is recovering well, though doctors say she isn't quite out of the woods yet."
+        },
+        {
+            "id": 399,
+            "idiom": "Over the hill",
+            "meaning": "Past one's prime or growing old.",
+            "usage_example": "Winning the triathlon at fifty proved he was nowhere near over the hill."
+        },
+        {
+            "id": 400,
+            "idiom": "Over the moon",
+            "meaning": "Thrilled and ecstatically happy.",
+            "usage_example": "They were over the moon when their adoption was finalized."
+        },
+        {
+            "id": 401,
+            "idiom": "Over the top",
+            "meaning": "Excessive, exaggerated, or needlessly extravagant.",
+            "usage_example": "Hiring fireworks for a Tuesday staff luncheon was a bit over the top."
+        },
+        {
+            "id": 402,
+            "idiom": "Paddle one's own canoe",
+            "meaning": "To be independent and manage one's own affairs without relying on others.",
+            "usage_example": "She left the family business because she wanted to paddle her own canoe."
+        },
+        {
+            "id": 403,
+            "idiom": "Paint the town red",
+            "meaning": "To go out and celebrate exuberantly.",
+            "usage_example": "After passing the medical boards, the cohort went out to paint the town red."
+        },
+        {
+            "id": 404,
+            "idiom": "Par for the course",
+            "meaning": "Completely typical and expected under the circumstances.",
+            "usage_example": "Delays at customs are par for the course during peak holiday shipping."
+        },
+        {
+            "id": 405,
+            "idiom": "Pass the buck",
+            "meaning": "To shift blame or responsibility onto someone else.",
+            "usage_example": "Strong leaders own mistakes rather than passing the buck to junior staff."
+        },
+        {
+            "id": 406,
+            "idiom": "Pass with flying colors",
+            "meaning": "To succeed brilliantly and effortlessly.",
+            "usage_example": "She passed her maritime navigation exam with flying colors."
+        },
+        {
+            "id": 407,
+            "idiom": "Pay through the nose",
+            "meaning": "To pay an excessively inflated price.",
+            "usage_example": "Travelers pay through the nose for bottled water inside the stadium."
+        },
+        {
+            "id": 408,
+            "idiom": "Penny wise and pound foolish",
+            "meaning": "Thrifty with minor expenses while wasteful with large ones.",
+            "usage_example": "Skipping routine roof maintenance to save a few hundred dollars is penny wise and pound foolish."
+        },
+        {
+            "id": 409,
+            "idiom": "Pick someone's brain",
+            "meaning": "To consult an expert casually to gather insights or advice.",
+            "usage_example": "May I buy you coffee and pick your brain about acoustic design?"
+        },
+        {
+            "id": 410,
+            "idiom": "Pie in the sky",
+            "meaning": "An unrealistically rosy promise or impractical dream.",
+            "usage_example": "Free supersonic commuting for everyone sounded like pie in the sky."
+        },
+        {
+            "id": 411,
+            "idiom": "Pinch of salt",
+            "meaning": "Healthy skepticism when evaluating a dubious claim.",
+            "usage_example": "Take anonymous online reviews with a pinch of salt."
+        },
+        {
+            "id": 412,
+            "idiom": "Pipe dream",
+            "meaning": "An unattainable fantasy or implausible plan.",
+            "usage_example": "Building a ski resort in the desert seemed like a pipe dream."
+        },
+        {
+            "id": 413,
+            "idiom": "Play by ear",
+            "meaning": "To improvise and decide next steps as events unfold.",
+            "usage_example": "Let's see how the weather holds up tomorrow and play it by ear."
+        },
+        {
+            "id": 414,
+            "idiom": "Play hardball",
+            "meaning": "To negotiate or compete ruthlessly and aggressively.",
+            "usage_example": "When the supplier refused to compromise, the buyer decided to play hardball."
+        },
+        {
+            "id": 415,
+            "idiom": "Play it safe",
+            "meaning": "To avoid unnecessary risks and choose the cautious option.",
+            "usage_example": "Rather than speeding up on wet roads, she played it safe and slowed down."
+        },
+        {
+            "id": 416,
+            "idiom": "Play second fiddle",
+            "meaning": "To occupy a subordinate or less prominent role.",
+            "usage_example": "Tired of playing second fiddle to the lead guitarist, he formed his own trio."
+        },
+        {
+            "id": 417,
+            "idiom": "Play with fire",
+            "meaning": "To engage recklessly in something dangerously risky.",
+            "usage_example": "Ignoring safety interlocks on high-voltage gear is playing with fire."
+        },
+        {
+            "id": 418,
+            "idiom": "Point of no return",
+            "meaning": "The stage beyond which reversing course is impossible.",
+            "usage_example": "Once the demolition charges are set, we pass the point of no return."
+        },
+        {
+            "id": 419,
+            "idiom": "Poker face",
+            "meaning": "An impassive facial expression that reveals no emotion or intent.",
+            "usage_example": "Even when he heard the surprisingly low counteroffer, he kept a flawless poker face."
+        },
+        {
+            "id": 420,
+            "idiom": "Pour cold water on",
+            "meaning": "To dampen enthusiasm for an idea by criticizing or discouraging it.",
+            "usage_example": "The treasurer poured cold water on the retreat plan by citing travel costs."
+        },
+        {
+            "id": 421,
+            "idiom": "Practice what you preach",
+            "meaning": "To live by the same principles and advice you urge upon others.",
+            "usage_example": "He tells employees to unplug on weekends and actually practices what he preaches."
+        },
+        {
+            "id": 422,
+            "idiom": "Pull a fast one",
+            "meaning": "To trick or swindle someone cleverly.",
+            "usage_example": "Check the itemized bill—the repair shop tried to pull a fast one with duplicate fees."
+        },
+        {
+            "id": 423,
+            "idiom": "Pull out all the stops",
+            "meaning": "To spare no effort or expense in order to achieve the best possible result.",
+            "usage_example": "The chef pulled out all the stops for the embassy banquet."
+        },
+        {
+            "id": 424,
+            "idiom": "Pull someone's leg",
+            "meaning": "To tease or joke with someone playfully.",
+            "usage_example": "Relax, I didn't actually lose your passport—I'm just pulling your leg."
+        },
+        {
+            "id": 425,
+            "idiom": "Pull strings",
+            "meaning": "To use personal connections or influence to secure an advantage.",
+            "usage_example": "He refused to pull strings to get his nephew into the academy."
+        },
+        {
+            "id": 426,
+            "idiom": "Pull the plug",
+            "meaning": "To abruptly halt a project, operation, or funding.",
+            "usage_example": "After two unprofitable years, investors finally pulled the plug on the app."
+        },
+        {
+            "id": 427,
+            "idiom": "Pull the wool over someone's eyes",
+            "meaning": "To deceive someone by hiding the truth.",
+            "usage_example": "Flashy packaging couldn't pull the wool over seasoned buyers' eyes."
+        },
+        {
+            "id": 428,
+            "idiom": "Pull yourself together",
+            "meaning": "To calm down and regain emotional composure.",
+            "usage_example": "She wiped her eyes, took a slow breath, and pulled herself together."
+        },
+        {
+            "id": 429,
+            "idiom": "Put a sock in it",
+            "meaning": "A blunt, informal way to tell someone to stop talking or making noise.",
+            "usage_example": "We're trying to watch the movie—put a sock in it!"
+        },
+        {
+            "id": 430,
+            "idiom": "Put all one's cards on the table",
+            "meaning": "To be completely open and transparent about one's intentions.",
+            "usage_example": "Let's put all our cards on the table so we can strike a fair deal."
+        },
+        {
+            "id": 431,
+            "idiom": "Put one's best foot forward",
+            "meaning": "To make the strongest, most favorable impression possible.",
+            "usage_example": "Dress neatly and research the team to put your best foot forward at the interview."
+        },
+        {
+            "id": 432,
+            "idiom": "Put one's foot down",
+            "meaning": "To assert authority firmly and refuse to yield.",
+            "usage_example": "When the renovation budget doubled, the homeowner finally put her foot down."
+        },
+        {
+            "id": 433,
+            "idiom": "Put one's foot in one's mouth",
+            "meaning": "To say something tactless or deeply embarrassing by mistake.",
+            "usage_example": "Asking when the baby was due when she wasn't pregnant was putting his foot in his mouth."
+        },
+        {
+            "id": 434,
+            "idiom": "Put on the back burner",
+            "meaning": "To postpone a lower-priority task until later.",
+            "usage_example": "We had to put the website redesign on the back burner during tax season."
+        },
+        {
+            "id": 435,
+            "idiom": "Put someone on a pedestal",
+            "meaning": "To idealize someone uncritically as if they were flawless.",
+            "usage_example": "Putting mentors on a pedestal makes it harder to learn from their real mistakes."
+        },
+        {
+            "id": 436,
+            "idiom": "Put the cart before the horse",
+            "meaning": "To do things in the wrong order, confusing cause and effect.",
+            "usage_example": "Printing business cards before validating the product puts the cart before the horse."
+        },
+        {
+            "id": 437,
+            "idiom": "Put two and two together",
+            "meaning": "To deduce the truth from obvious clues.",
+            "usage_example": "Seeing the suitcases and boarding passes, she quickly put two and two together."
+        },
+        {
+            "id": 438,
+            "idiom": "Rain on someone's parade",
+            "meaning": "To spoil someone's joyful celebration or enthusiasm.",
+            "usage_example": "I hate to rain on your parade, but the concert venue just closed for repairs."
+        },
+        {
+            "id": 439,
+            "idiom": "Raise the bar",
+            "meaning": "To elevate the standard of quality or performance expected.",
+            "usage_example": "Her meticulous research paper raised the bar for the entire seminar."
+        },
+        {
+            "id": 440,
+            "idiom": "Read between the lines",
+            "meaning": "To discern a hidden or implied meaning not stated explicitly.",
+            "usage_example": "Reading between the lines of the memo, layoffs seemed imminent."
+        },
+        {
+            "id": 441,
+            "idiom": "Red herring",
+            "meaning": "A misleading clue or distraction that diverts attention from the real issue.",
+            "usage_example": "The suspect's missing scarf turned out to be a clever red herring."
+        },
+        {
+            "id": 442,
+            "idiom": "Red tape",
+            "meaning": "Excessive bureaucratic rules and paperwork that delay action.",
+            "usage_example": "Getting a sidewalk cafe permit required months of municipal red tape."
+        },
+        {
+            "id": 443,
+            "idiom": "Rein in",
+            "meaning": "To restrain, curb, or bring something under tighter control.",
+            "usage_example": "The studio had to rein in visual effects spending before costs spiraled."
+        },
+        {
+            "id": 444,
+            "idiom": "Ring a bell",
+            "meaning": "To sound faintly familiar without sparking complete recall.",
+            "usage_example": "The author's name rings a bell, though I haven't read her latest novel."
+        },
+        {
+            "id": 445,
+            "idiom": "Rise and shine",
+            "meaning": "A cheerful encouragement to wake up and start the day.",
+            "usage_example": "Rise and shine, campers—breakfast is sizzling on the griddle!"
+        },
+        {
+            "id": 446,
+            "idiom": "Rock the boat",
+            "meaning": "To disturb a stable or comfortable situation unnecessarily.",
+            "usage_example": "Most board members preferred quiet stability and hesitated to rock the boat."
+        },
+        {
+            "id": 447,
+            "idiom": "Roll with the punches",
+            "meaning": "To adapt resiliently to unexpected setbacks and difficulties.",
+            "usage_example": "Touring musicians quickly learn how to roll with the punches."
+        },
+        {
+            "id": 448,
+            "idiom": "Rome wasn't built in a day",
+            "meaning": "Ambitious achievements take patience, sustained effort, and time.",
+            "usage_example": "Don't get discouraged by slow progress on your fluency—Rome wasn't built in a day."
+        },
+        {
+            "id": 449,
+            "idiom": "Rub salt in the wound",
+            "meaning": "To worsen someone's pain or humiliation with an insensitive act or remark.",
+            "usage_example": "Reminding him of the missed penalty only rubbed salt in the wound."
+        },
+        {
+            "id": 450,
+            "idiom": "Rub someone the wrong way",
+            "meaning": "To irritate or annoy someone unintentionally.",
+            "usage_example": "His overly blunt emails tended to rub new colleagues the wrong way."
+        },
+        {
+            "id": 451,
+            "idiom": "Rule of thumb",
+            "meaning": "A practical, approximate guideline based on experience rather than exact science.",
+            "usage_example": "As a rule of thumb, pack half the clothes and twice the socks you think you need."
+        },
+        {
+            "id": 452,
+            "idiom": "Run out of steam",
+            "meaning": "To lose energy, momentum, or enthusiasm before finishing.",
+            "usage_example": "The fundraising drive started strong but ran out of steam in November."
+        },
+        {
+            "id": 453,
+            "idiom": "Sacred cow",
+            "meaning": "An institution, belief, or custom regarded as immune to criticism.",
+            "usage_example": "In the newsroom, the printed Sunday crossword remained a sacred cow."
+        },
+        {
+            "id": 454,
+            "idiom": "Safe and sound",
+            "meaning": "Uninjured and out of danger.",
+            "usage_example": "Despite the bumpy turbulence, we landed safe and sound in Zurich."
+        },
+        {
+            "id": 455,
+            "idiom": "Salt of the earth",
+            "meaning": "An honest, dependable, and genuinely good person.",
+            "usage_example": "The volunteers who run the neighborhood pantry are the salt of the earth."
+        },
+        {
+            "id": 456,
+            "idiom": "Save face",
+            "meaning": "To protect one's reputation or avoid public embarrassment.",
+            "usage_example": "They offered him a graceful resignation to let him save face."
+        },
+        {
+            "id": 457,
+            "idiom": "Save for a rainy day",
+            "meaning": "To set aside money or resources for unexpected future emergencies.",
+            "usage_example": "Her grandmother always taught her to save part of every paycheck for a rainy day."
+        },
+        {
+            "id": 458,
+            "idiom": "Saved by the bell",
+            "meaning": "Rescued from an awkward or difficult spot at the very last second.",
+            "usage_example": "Just as the professor called on me for an answer I didn't know, I was saved by the bell."
+        },
+        {
+            "id": 459,
+            "idiom": "Scapegoat",
+            "meaning": "A person unfairly blamed for the mistakes or failures of others.",
+            "usage_example": "Firing the junior analyst looked like using him as a scapegoat for management's errors."
+        },
+        {
+            "id": 460,
+            "idiom": "Scratch the surface",
+            "meaning": "To deal with only a tiny fraction of a deep or complex subject.",
+            "usage_example": "A weekend seminar barely scratches the surface of marine ecology."
+        },
+        {
+            "id": 461,
+            "idiom": "Second to none",
+            "meaning": "Unsurpassed in quality; the very best.",
+            "usage_example": "The tailor's stitching on wool coats is second to none."
+        },
+        {
+            "id": 462,
+            "idiom": "See eye to eye",
+            "meaning": "To agree completely on a matter.",
+            "usage_example": "They rarely see eye to eye on politics, yet they remain close friends."
+        },
+        {
+            "id": 463,
+            "idiom": "See the light",
+            "meaning": "To finally understand or recognize the truth.",
+            "usage_example": "After months of stubbornness, he finally saw the light and apologized."
+        },
+        {
+            "id": 464,
+            "idiom": "Sell like hotcakes",
+            "meaning": "To sell rapidly and in huge quantities.",
+            "usage_example": "Her handmade ceramic mugs sold like hotcakes at the craft fair."
+        },
+        {
+            "id": 465,
+            "idiom": "Set in stone",
+            "meaning": "Permanent and impossible to alter.",
+            "usage_example": "The itinerary isn't set in stone—we can swap museums if it rains."
+        },
+        {
+            "id": 466,
+            "idiom": "Set the record straight",
+            "meaning": "To correct a false impression with accurate facts.",
+            "usage_example": "She held a brief Q&A to set the record straight about the merger rumors."
+        },
+        {
+            "id": 467,
+            "idiom": "Shake a leg",
+            "meaning": "An informal urge to hurry up and get moving.",
+            "usage_example": "Shake a leg or we'll miss the opening kickoff!"
+        },
+        {
+            "id": 468,
+            "idiom": "Shed light on",
+            "meaning": "To clarify or reveal new information about a puzzling matter.",
+            "usage_example": "Newly discovered letters shed light on the composer's final symphony."
+        },
+        {
+            "id": 469,
+            "idiom": "Shoot oneself in the foot",
+            "meaning": "To inadvertently damage one's own interests through a foolish action.",
+            "usage_example": "Canceling customer support to cut costs was shooting themselves in the foot."
+        },
+        {
+            "id": 470,
+            "idiom": "Shot in the dark",
+            "meaning": "A wild guess or attempt made with very little information.",
+            "usage_example": "Guessing the attic passcode on the first try was a pure shot in the dark."
+        },
+        {
+            "id": 471,
+            "idiom": "Show one's true colors",
+            "meaning": "To reveal one's real character, especially under stress.",
+            "usage_example": "When profits dipped, the seemingly friendly partner showed his true colors."
+        },
+        {
+            "id": 472,
+            "idiom": "Silver bullet",
+            "meaning": "A simple, magical solution to a highly complex problem.",
+            "usage_example": "No single policy is a silver bullet for affordable housing."
+        },
+        {
+            "id": 473,
+            "idiom": "Sit on the fence",
+            "meaning": "To avoid taking sides in a dispute or decision.",
+            "usage_example": "You can't sit on the fence forever; eventually you have to vote yes or no."
+        },
+        {
+            "id": 474,
+            "idiom": "Skeleton in the closet",
+            "meaning": "An embarrassing or shameful secret kept hidden from public view.",
+            "usage_example": "Vetting teams check carefully for any skeleton in a candidate's closet."
+        },
+        {
+            "id": 475,
+            "idiom": "Skating on thin ice",
+            "meaning": "Taking a dangerous risk that could quickly lead to trouble.",
+            "usage_example": "Ignoring two compliance notices meant the contractor was skating on thin ice."
+        },
+        {
+            "id": 476,
+            "idiom": "Sleep on it",
+            "meaning": "To delay making an important decision until the next day.",
+            "usage_example": "That's a generous counteroffer—let me sleep on it and call you tomorrow."
+        },
+        {
+            "id": 477,
+            "idiom": "Slip of the tongue",
+            "meaning": "An accidental verbal mistake.",
+            "usage_example": "Calling the host by his brother's name was an innocent slip of the tongue."
+        },
+        {
+            "id": 478,
+            "idiom": "Slow and steady wins the race",
+            "meaning": "Consistent, patient effort outperforms erratic bursts of speed.",
+            "usage_example": "He studied thirty minutes every single evening because slow and steady wins the race."
+        },
+        {
+            "id": 479,
+            "idiom": "Smell a rat",
+            "meaning": "To suspect deceit, dishonesty, or foul play.",
+            "usage_example": "When the contractor demanded cash upfront with no receipt, she immediately smelled a rat."
+        },
+        {
+            "id": 480,
+            "idiom": "Smoke and mirrors",
+            "meaning": "Deceptive illusions used to obscure the truth or exaggerate success.",
+            "usage_example": "The impressive demo turned out to be mostly smoke and mirrors."
+        },
+        {
+            "id": 481,
+            "idiom": "Smooth sailing",
+            "meaning": "Easy, unobstructed progress without complications.",
+            "usage_example": "Once customs cleared the crates, the rest of the exhibition setup was smooth sailing."
+        },
+        {
+            "id": 482,
+            "idiom": "Snake in the grass",
+            "meaning": "A treacherous, deceitful person pretending to be a friend.",
+            "usage_example": "He acted supportive in meetings while secretly undermining her—a real snake in the grass."
+        },
+        {
+            "id": 483,
+            "idiom": "Snowed under",
+            "meaning": "Overwhelmed with an excessive amount of work.",
+            "usage_example": "During April, accountants are completely snowed under with client returns."
+        },
+        {
+            "id": 484,
+            "idiom": "Sour grapes",
+            "meaning": "Disparaging something simply because one cannot obtain it.",
+            "usage_example": "Calling the trophy worthless right after losing sounded like pure sour grapes."
+        },
+        {
+            "id": 485,
+            "idiom": "Speak of the devil",
+            "meaning": "Said when a person unexpectedly appears right as they are being discussed.",
+            "usage_example": "Speak of the devil—we were just talking about your trip to Lisbon!"
+        },
+        {
+            "id": 486,
+            "idiom": "Spill the beans",
+            "meaning": "To reveal secret or confidential information.",
+            "usage_example": "Come on, spill the beans—who won the design contest?"
+        },
+        {
+            "id": 487,
+            "idiom": "Split hairs",
+            "meaning": "To argue over petty, trivial distinctions.",
+            "usage_example": "Whether it arrived at 2:01 or 2:03 is splitting hairs; let's move on."
+        },
+        {
+            "id": 488,
+            "idiom": "Spread oneself too thin",
+            "meaning": "To take on too many commitments at once, lowering one's effectiveness.",
+            "usage_example": "Volunteering for four committees spread him too thin."
+        },
+        {
+            "id": 489,
+            "idiom": "Square peg in a round hole",
+            "meaning": "Someone unsuited to the environment or role they occupy.",
+            "usage_example": "As a kinetic sculptor in an auditing cubicle, he felt like a square peg in a round hole."
+        },
+        {
+            "id": 490,
+            "idiom": "Stab in the back",
+            "meaning": "A treacherous betrayal by someone trusted.",
+            "usage_example": "Leaking his private draft to a competitor felt like a stab in the back."
+        },
+        {
+            "id": 491,
+            "idiom": "Stand one's ground",
+            "meaning": "To refuse to retreat or compromise under pressure.",
+            "usage_example": "Even when critics grew loud, the librarian stood her ground on open access."
+        },
+        {
+            "id": 492,
+            "idiom": "Start from scratch",
+            "meaning": "To begin completely anew without reusing previous work.",
+            "usage_example": "When the file corrupted, the illustrator had to start from scratch."
+        },
+        {
+            "id": 493,
+            "idiom": "Steal someone's thunder",
+            "meaning": "To take away attention or credit rightfully belonging to someone else.",
+            "usage_example": "Announcing her own engagement at her brother's graduation dinner stole his thunder."
+        },
+        {
+            "id": 494,
+            "idiom": "Stick to one's guns",
+            "meaning": "To hold firmly to one's beliefs or decisions despite opposition.",
+            "usage_example": "The coach stuck to his guns and kept the young goalkeeper in the lineup."
+        },
+        {
+            "id": 495,
+            "idiom": "Storm in a teacup",
+            "meaning": "Great fuss and uproar over a trivial issue.",
+            "usage_example": "The argument over the office coffee brand turned out to be a storm in a teacup."
+        },
+        {
+            "id": 496,
+            "idiom": "Straight from the shoulder",
+            "meaning": "Spoken frankly, directly, and honestly.",
+            "usage_example": "I appreciate feedback delivered straight from the shoulder."
+        },
+        {
+            "id": 497,
+            "idiom": "Straw that broke the camel's back",
+            "meaning": "The final minor burden that causes a complete breakdown.",
+            "usage_example": "A sudden rent hike on top of supply shortages was the straw that broke the camel's back."
+        },
+        {
+            "id": 498,
+            "idiom": "Strike while the iron is hot",
+            "meaning": "To act decisively at the exact moment conditions are most favorable.",
+            "usage_example": "With buyer interest surging, let's strike while the iron is hot and launch."
+        },
+        {
+            "id": 499,
+            "idiom": "Swan song",
+            "meaning": "A final performance, work, or appearance before retirement or death.",
+            "usage_example": "That sold-out Vienna recital proved to be the pianist's unforgettable swan song."
+        },
+        {
+            "id": 500,
+            "idiom": "Sweep under the rug",
+            "meaning": "To conceal an embarrassing mistake or problem rather than addressing it.",
+            "usage_example": "Sweeping safety complaints under the rug only invites a bigger crisis later."
+        },
+        {
+            "id": 501,
+            "idiom": "Take a rain check",
+            "meaning": "To politely decline an invitation now while proposing to accept it later.",
+            "usage_example": "I'm swamped tonight, so may I take a rain check on dinner?"
+        },
+        {
+            "id": 502,
+            "idiom": "Take it with a grain of salt",
+            "meaning": "To view a statement skeptically rather than accepting it literally.",
+            "usage_example": "He loves embellishing travel stories, so take his tale with a grain of salt."
+        },
+        {
+            "id": 503,
+            "idiom": "Take the bull by the horns",
+            "meaning": "To confront a difficult or intimidating challenge boldly and directly.",
+            "usage_example": "Instead of waiting for someone else to mediate, she took the bull by the horns."
+        },
+        {
+            "id": 504,
+            "idiom": "Take the cake",
+            "meaning": "To surpass all others, often in absurdity or audacity.",
+            "usage_example": "I've heard creative excuses for tardiness, but blaming a stray alpaca takes the cake."
+        },
+        {
+            "id": 505,
+            "idiom": "Take with a pinch of salt",
+            "meaning": "To regard a claim cautiously without complete belief.",
+            "usage_example": "Treat early box-office predictions with a pinch of salt."
+        },
+        {
+            "id": 506,
+            "idiom": "Talk of the town",
+            "meaning": "The main subject of excited local gossip and conversation.",
+            "usage_example": "The newly restored art-deco cinema became the talk of the town overnight."
+        },
+        {
+            "id": 507,
+            "idiom": "Test the waters",
+            "meaning": "To gauge reaction or feasibility cautiously before making a full commitment.",
+            "usage_example": "They opened a weekend pop-up booth to test the waters before signing a five-year lease."
+        },
+        {
+            "id": 508,
+            "idiom": "The best of a bad bargain",
+            "meaning": "Making the most positive outcome possible out of an unfavorable situation.",
+            "usage_example": "Stuck at the airport overnight, we made the best of a bad bargain and played cards."
+        },
+        {
+            "id": 509,
+            "idiom": "The whole nine yards",
+            "meaning": "Everything possible; the full extent of something.",
+            "usage_example": "For their fiftieth anniversary, the family went the whole nine yards with a live jazz band."
+        },
+        {
+            "id": 510,
+            "idiom": "Thick as thieves",
+            "meaning": "Extremely close, loyal, and sharing secrets.",
+            "usage_example": "Ever since summer camp, those three cousins have been thick as thieves."
+        },
+        {
+            "id": 511,
+            "idiom": "Think outside the box",
+            "meaning": "To approach a problem creatively beyond conventional assumptions.",
+            "usage_example": "Packing goods in reusable steel crates required thinking outside the box."
+        },
+        {
+            "id": 512,
+            "idiom": "Through thick and thin",
+            "meaning": "Remaining faithful and supportive through both good times and hardships.",
+            "usage_example": "Her childhood best friend stood beside her through thick and thin."
+        },
+        {
+            "id": 513,
+            "idiom": "Throw caution to the wind",
+            "meaning": "To act boldly or recklessly without worrying about risks.",
+            "usage_example": "After twenty years at a desk, he threw caution to the wind and bought a vineyard."
+        },
+        {
+            "id": 514,
+            "idiom": "Throw in the towel",
+            "meaning": "To admit defeat and quit.",
+            "usage_example": "After four grueling overtimes, neither squad was willing to throw in the towel."
+        },
+        {
+            "id": 515,
+            "idiom": "Throw someone under the bus",
+            "meaning": "To sacrifice or blame a colleague selfishly to protect oneself.",
+            "usage_example": "When the pitch failed, he tried to throw the intern under the bus."
+        },
+        {
+            "id": 516,
+            "idiom": "Tie the knot",
+            "meaning": "To get married.",
+            "usage_example": "After seven years together, Maya and Daniel are finally tying the knot in October."
+        },
+        {
+            "id": 517,
+            "idiom": "Tighten one's belt",
+            "meaning": "To spend less money and live more frugally during lean times.",
+            "usage_example": "With freelance gigs slowing down, we tightened our belts for a few months."
+        },
+        {
+            "id": 518,
+            "idiom": "Time flies",
+            "meaning": "Time seems to pass remarkably fast, especially when busy or happy.",
+            "usage_example": "Time flies when you're absorbed in restoring a vintage radio."
+        },
+        {
+            "id": 519,
+            "idiom": "Tip of the iceberg",
+            "meaning": "A small visible part of a much larger hidden problem or phenomenon.",
+            "usage_example": "Those three overdue invoices were merely the tip of the iceberg."
+        },
+        {
+            "id": 520,
+            "idiom": "To each his own",
+            "meaning": "Everyone is entitled to their own personal tastes and preferences.",
+            "usage_example": "I can't stand pineapple on pizza, though to each his own."
+        },
+        {
+            "id": 521,
+            "idiom": "Toe the line",
+            "meaning": "To conform strictly to authority, rules, or group expectations.",
+            "usage_example": "New recruits are expected to toe the line on uniform standards."
+        },
+        {
+            "id": 522,
+            "idiom": "Tongue-in-cheek",
+            "meaning": "Said humorously or ironically rather than completely seriously.",
+            "usage_example": "Her tongue-in-cheek review praised the cafeteria soup for its architectural density."
+        },
+        {
+            "id": 523,
+            "idiom": "Too many cooks spoil the broth",
+            "meaning": "Having too many people involved in a task ruins the outcome.",
+            "usage_example": "Five editors rewriting one headline proved that too many cooks spoil the broth."
+        },
+        {
+            "id": 524,
+            "idiom": "Touch and go",
+            "meaning": "Uncertain and precarious, with the outcome hanging in the balance.",
+            "usage_example": "For two days after the storm, ferry service remained touch and go."
+        },
+        {
+            "id": 525,
+            "idiom": "Touch base",
+            "meaning": "To briefly reconnect or check in with someone.",
+            "usage_example": "Let's touch base on Wednesday afternoon once the samples arrive."
+        },
+        {
+            "id": 526,
+            "idiom": "Tough cookie",
+            "meaning": "A resilient, determined person who is not easily intimidated.",
+            "usage_example": "Recovering from injury to win the title proved she's a tough cookie."
+        },
+        {
+            "id": 527,
+            "idiom": "Turn a blind eye",
+            "meaning": "To deliberately ignore wrongdoing or an inconvenient fact.",
+            "usage_example": "Supervisors can no longer turn a blind eye to overtime violations."
+        },
+        {
+            "id": 528,
+            "idiom": "Turn over a new leaf",
+            "meaning": "To reform one's habits and make a fresh, positive start.",
+            "usage_example": "After college, he turned over a new leaf and began waking early to exercise."
+        },
+        {
+            "id": 529,
+            "idiom": "Turn the tables",
+            "meaning": "To reverse a situation so that the disadvantaged side gains control.",
+            "usage_example": "A sudden counterattack turned the tables in the final ten minutes."
+        },
+        {
+            "id": 530,
+            "idiom": "Two wrongs don't make a right",
+            "meaning": "Retaliating with bad behavior does not justify or fix an earlier wrong.",
+            "usage_example": "Spreading gossip about him just because he mocked you won't help—two wrongs don't make a right."
+        },
+        {
+            "id": 531,
+            "idiom": "Under one's belt",
+            "meaning": "Safely achieved or acquired as valuable experience.",
+            "usage_example": "With two marathons under her belt, she felt ready for an ultramarathon."
+        },
+        {
+            "id": 532,
+            "idiom": "Under the radar",
+            "meaning": "Operating quietly without attracting public or official notice.",
+            "usage_example": "The small robotics team worked under the radar for three years before unveiling its prototype."
+        },
+        {
+            "id": 533,
+            "idiom": "Up in arms",
+            "meaning": "Outraged and protesting vigorously.",
+            "usage_example": "Residents were up in arms over the plan to pave the community orchard."
+        },
+        {
+            "id": 534,
+            "idiom": "Up in the air",
+            "meaning": "Unresolved and uncertain.",
+            "usage_example": "Our autumn travel dates are still up in the air until the conference schedule posts."
+        },
+        {
+            "id": 535,
+            "idiom": "Up the ante",
+            "meaning": "To raise the stakes, risks, or expectations in a competition.",
+            "usage_example": "When the rival offered free shipping, we upped the ante with same-day delivery."
+        },
+        {
+            "id": 536,
+            "idiom": "Upside down",
+            "meaning": "In complete chaos or total disorder.",
+            "usage_example": "Moving house turned our routine upside down for two weeks."
+        },
+        {
+            "id": 537,
+            "idiom": "Vanish into thin air",
+            "meaning": "To disappear completely and mysteriously without a trace.",
+            "usage_example": "My spare set of keys seemed to vanish into thin air."
+        },
+        {
+            "id": 538,
+            "idiom": "Walk on eggshells",
+            "meaning": "To act with extreme caution to avoid offending or upsetting someone.",
+            "usage_example": "Everyone walked on eggshells around the director on opening night."
+        },
+        {
+            "id": 539,
+            "idiom": "Walk the talk",
+            "meaning": "To back up one's stated principles with consistent actions.",
+            "usage_example": "A mentor who walks the talk earns lasting respect."
+        },
+        {
+            "id": 540,
+            "idiom": "Wash one's hands of",
+            "meaning": "To renounce all responsibility for or involvement with something.",
+            "usage_example": "After his warnings were ignored twice, he washed his hands of the risky deal."
+        },
+        {
+            "id": 541,
+            "idiom": "Watch like a hawk",
+            "meaning": "To observe someone or something with intense, unblinking vigilance.",
+            "usage_example": "The museum guard watched the priceless manuscripts like a hawk."
+        },
+        {
+            "id": 542,
+            "idiom": "Water under the bridge",
+            "meaning": "Past disagreements or mistakes that are forgiven and no longer matter.",
+            "usage_example": "We argued fiercely back in grad school, but that's all water under the bridge now."
+        },
+        {
+            "id": 543,
+            "idiom": "Wear many hats",
+            "meaning": "To perform several distinct roles or responsibilities.",
+            "usage_example": "At a five-person nonprofit, every staffer wears many hats."
+        },
+        {
+            "id": 544,
+            "idiom": "Wear one's heart on one's sleeve",
+            "meaning": "To display one's genuine emotions openly without concealment.",
+            "usage_example": "You always know how Jonah feels because he wears his heart on his sleeve."
+        },
+        {
+            "id": 545,
+            "idiom": "Weather the storm",
+            "meaning": "To endure a period of severe difficulty and emerge intact.",
+            "usage_example": "Prudent cash reserves helped the family diner weather the economic storm."
+        },
+        {
+            "id": 546,
+            "idiom": "Wet blanket",
+            "meaning": "Someone who dampens everyone else's fun or enthusiasm.",
+            "usage_example": "Don't be a wet blanket—come sing at least one song with us!"
+        },
+        {
+            "id": 547,
+            "idiom": "When in Rome, do as the Romans do",
+            "meaning": "Adapt to local customs and practices when visiting an unfamiliar place.",
+            "usage_example": "I usually eat dinner early, but in Madrid we dined at ten—when in Rome, do as the Romans do."
+        },
+        {
+            "id": 548,
+            "idiom": "When pigs fly",
+            "meaning": "Never; describing something utterly impossible.",
+            "usage_example": "He'll voluntarily organize his garage when pigs fly."
+        },
+        {
+            "id": 549,
+            "idiom": "Where there's smoke, there's fire",
+            "meaning": "Persistent rumors usually stem from at least a kernel of truth.",
+            "usage_example": "Three separate vendors mentioned late payments—where there's smoke, there's fire."
+        },
+        {
+            "id": 550,
+            "idiom": "White elephant",
+            "meaning": "A costly possession that is burdensome to maintain and of little practical use.",
+            "usage_example": "The empty Olympic stadium became an expensive white elephant for the city."
+        },
+        {
+            "id": 551,
+            "idiom": "White lie",
+            "meaning": "A minor, harmless falsehood told to spare someone's feelings.",
+            "usage_example": "Telling her the burnt cookies tasted fine was a gentle white lie."
+        },
+        {
+            "id": 552,
+            "idiom": "Whole new ballgame",
+            "meaning": "A completely different situation with new rules and challenges.",
+            "usage_example": "Managing fifty engineers is a whole new ballgame compared to coding solo."
+        },
+        {
+            "id": 553,
+            "idiom": "Wild goose chase",
+            "meaning": "A pointless, frustrating pursuit of something impossible to find.",
+            "usage_example": "Following the outdated map sent us on a two-hour wild goose chase."
+        },
+        {
+            "id": 554,
+            "idiom": "Win hands down",
+            "meaning": "To triumph effortlessly and by a wide margin.",
+            "usage_example": "Her sourdough loaf won the county baking ribbon hands down."
+        },
+        {
+            "id": 555,
+            "idiom": "Window shopping",
+            "meaning": "Browsing store displays purely for pleasure without intending to buy.",
+            "usage_example": "We spent a relaxed Sunday afternoon window shopping along the avenue."
+        },
+        {
+            "id": 556,
+            "idiom": "Wipe the slate clean",
+            "meaning": "To erase past errors or obligations and begin fresh.",
+            "usage_example": "Paying off the final loan finally wiped the slate clean."
+        },
+        {
+            "id": 557,
+            "idiom": "Wolf in sheep's clothing",
+            "meaning": "Someone who hides malicious intentions behind a harmless, friendly facade.",
+            "usage_example": "The polite consultant turned out to be a wolf in sheep's clothing who poached their clients."
+        },
+        {
+            "id": 558,
+            "idiom": "Word of mouth",
+            "meaning": "Informal personal recommendations passed from person to person.",
+            "usage_example": "Without spending a dime on ads, the taco truck grew entirely by word of mouth."
+        },
+        {
+            "id": 559,
+            "idiom": "Work one's fingers to the bone",
+            "meaning": "To labor relentlessly and exhaustingly.",
+            "usage_example": "She worked her fingers to the bone to put both daughters through university."
+        },
+        {
+            "id": 560,
+            "idiom": "Worth one's salt",
+            "meaning": "Competent, capable, and deserving of one's pay or reputation.",
+            "usage_example": "Any mechanic worth their salt checks the brake lines during an oil change."
+        },
+        {
+            "id": 561,
+            "idiom": "Wrap one's head around",
+            "meaning": "To comprehend something complex, surprising, or unfamiliar.",
+            "usage_example": "It took a few minutes to wrap my head around how vast the canyon really is."
+        },
+        {
+            "id": 562,
+            "idiom": "Writing on the wall",
+            "meaning": "Clear signs that failure, decline, or major change is inevitable.",
+            "usage_example": "Seeing three flagship stores close in one quarter, employees saw the writing on the wall."
+        },
+        {
+            "id": 563,
+            "idiom": "Year in, year out",
+            "meaning": "Consistently and reliably every single year without interruption.",
+            "usage_example": "Year in, year out, the volunteers restore the hiking trails each spring."
+        },
+        {
+            "id": 564,
+            "idiom": "You can lead a horse to water, but you can't make it drink",
+            "meaning": "You can give someone an opportunity, yet you cannot force them to take it.",
+            "usage_example": "We provided tutoring and free textbooks, but you can lead a horse to water and still can't make it drink."
+        },
+        {
+            "id": 565,
+            "idiom": "You can't have your cake and eat it too",
+            "meaning": "You cannot enjoy two mutually incompatible benefits simultaneously.",
+            "usage_example": "You can't demand zero property taxes and brand-new parks—you can't have your cake and eat it too."
+        },
+        {
+            "id": 566,
+            "idiom": "You can't make an omelet without breaking eggs",
+            "meaning": "Achieving meaningful progress inevitably involves some disruption or cost.",
+            "usage_example": "Rewiring the historic theater meant closing for a month; you can't make an omelet without breaking eggs."
+        },
+        {
+            "id": 567,
+            "idiom": "You can't teach an old dog new tricks",
+            "meaning": "It is difficult to persuade someone entrenched in habits to adopt new ways.",
+            "usage_example": "Convincing Grandpa to switch from paper maps to GPS felt like teaching an old dog new tricks."
+        },
+        {
+            "id": 568,
+            "idiom": "You reap what you sow",
+            "meaning": "The consequences you experience directly reflect the effort and choices you invest.",
+            "usage_example": "Treating suppliers fairly built decades of loyalty—you truly reap what you sow."
+        },
+        {
+            "id": 569,
+            "idiom": "Zero in on",
+            "meaning": "To focus attention sharply on a specific target or core issue.",
+            "usage_example": "The troubleshooting team quickly zeroed in on the faulty relay switch."
+        },
+        {
+            "id": 570,
+            "idiom": "A breath of fresh air",
+            "meaning": "Someone or something refreshingly new, different, and pleasant.",
+            "usage_example": "After months of rigid meetings, her practical and upbeat style was a breath of fresh air."
+        },
+        {
+            "id": 571,
+            "idiom": "A penny saved is a penny earned",
+            "meaning": "Money you avoid spending is just as valuable as money you earn.",
+            "usage_example": "Cooking lunch at home feels small daily, yet a penny saved is a penny earned."
+        },
+        {
+            "id": 572,
+            "idiom": "A storm is brewing",
+            "meaning": "Signs suggest trouble or intense conflict is about to erupt.",
+            "usage_example": "When both managers walked out silently, everyone knew a storm was brewing."
+        },
+        {
+            "id": 573,
+            "idiom": "Above and beyond",
+            "meaning": "Doing far more than what is expected or required.",
+            "usage_example": "The support engineer went above and beyond by hopping on a call on Sunday evening."
+        },
+        {
+            "id": 574,
+            "idiom": "Ace up one's sleeve",
+            "meaning": "A secret advantage or clever plan kept hidden until the right moment.",
+            "usage_example": "She stayed quiet during the pitch because she still had an ace up her sleeve."
+        },
+        {
+            "id": 575,
+            "idiom": "Ahead of the curve",
+            "meaning": "More advanced or prepared than competitors or current trends.",
+            "usage_example": "Adopting automated backups early kept the small shop ahead of the curve."
+        },
+        {
+            "id": 576,
+            "idiom": "Air one's dirty laundry",
+            "meaning": "To discuss private disputes or embarrassing matters in public.",
+            "usage_example": "Let's settle this privately instead of airing our dirty laundry in the group chat."
+        },
+        {
+            "id": 577,
+            "idiom": "All walks of life",
+            "meaning": "People from every background, profession, and social level.",
+            "usage_example": "The neighborhood running club attracts folks from all walks of life."
+        },
+        {
+            "id": 578,
+            "idiom": "Backseat driver",
+            "meaning": "Someone who constantly offers unwanted advice on how another person should do something.",
+            "usage_example": "Stop being a backseat driver and let him finish debugging the query his own way."
+        },
+        {
+            "id": 579,
+            "idiom": "Bad apple",
+            "meaning": "One dishonest or disruptive person who harms an entire group.",
+            "usage_example": "Most reviews were stellar; it only took one bad apple to cause a headache."
+        },
+        {
+            "id": 580,
+            "idiom": "Bare bones",
+            "meaning": "Only the most basic, essential parts without extras.",
+            "usage_example": "We shipped a bare-bones prototype first to see if anyone actually wanted it."
+        },
+        {
+            "id": 581,
+            "idiom": "Be in someone's shoes",
+            "meaning": "To imagine yourself in another person's situation to understand them better.",
+            "usage_example": "Before judging her decision, try putting yourself in her shoes for a minute."
+        },
+        {
+            "id": 582,
+            "idiom": "Behind the scenes",
+            "meaning": "Out of public view, where the real work or planning happens.",
+            "usage_example": "A dozen volunteers worked tirelessly behind the scenes to make the festival look effortless."
+        },
+        {
+            "id": 583,
+            "idiom": "Bellwether",
+            "meaning": "An indicator or trendsetter that predicts how a larger group will move.",
+            "usage_example": "Local cafe foot traffic became a surprisingly accurate bellwether for downtown recovery."
+        },
+        {
+            "id": 584,
+            "idiom": "Big picture",
+            "meaning": "The overall situation or long-term goal rather than small isolated details.",
+            "usage_example": "Don't get stuck on one delayed email—zoom out and look at the big picture."
+        },
+        {
+            "id": 585,
+            "idiom": "Birds of a feather flock together",
+            "meaning": "People with similar interests, habits, or personalities naturally gravitate toward each other.",
+            "usage_example": "All the midnight coders ended up at the same table—birds of a feather flock together."
+        },
+        {
+            "id": 586,
+            "idiom": "Bitter pill to swallow",
+            "meaning": "An unpleasant truth or disappointment that is hard to accept.",
+            "usage_example": "Losing the finals by a single point was a bitter pill to swallow."
+        },
+        {
+            "id": 587,
+            "idiom": "Blessing and a curse",
+            "meaning": "Something that brings both welcome advantages and frustrating drawbacks.",
+            "usage_example": "Having a photographic memory for awkward moments is both a blessing and a curse."
+        },
+        {
+            "id": 588,
+            "idiom": "Blind leading the blind",
+            "meaning": "An inexperienced person trying to guide someone who knows even less.",
+            "usage_example": "Neither of us had ever assembled flat-pack furniture—it was the blind leading the blind."
+        },
+        {
+            "id": 589,
+            "idiom": "Bottom line",
+            "meaning": "The most essential point, conclusion, or financial outcome.",
+            "usage_example": "The bottom line is simple: if the tool isn't easy to use, nobody will open it."
+        },
+        {
+            "id": 590,
+            "idiom": "Break new ground",
+            "meaning": "To pioneer an innovative method, discovery, or area of work.",
+            "usage_example": "Their low-cost water filter broke new ground in rural engineering."
+        },
+        {
+            "id": 591,
+            "idiom": "Bright and early",
+            "meaning": "Very early in the morning, feeling alert and ready.",
+            "usage_example": "We met at the trailhead bright and early at 6 a.m. to beat the afternoon heat."
+        },
+        {
+            "id": 592,
+            "idiom": "Burn the boats",
+            "meaning": "To commit completely to a path by removing any option of retreating.",
+            "usage_example": "Quitting his safety-net job to build the studio full-time was his way of burning the boats."
+        },
+        {
+            "id": 593,
+            "idiom": "By leaps and bounds",
+            "meaning": "Improving or growing remarkably quickly.",
+            "usage_example": "Once she started speaking daily with locals, her Spanish improved by leaps and bounds."
+        },
+        {
+            "id": 594,
+            "idiom": "Call someone's bluff",
+            "meaning": "To challenge someone to prove a threat or bold claim they probably cannot back up.",
+            "usage_example": "He threatened to walk out of the deal, so we called his bluff and he immediately softened."
+        },
+        {
+            "id": 595,
+            "idiom": "Calm before the storm",
+            "meaning": "A quiet, peaceful stretch right before a chaotic or intense period begins.",
+            "usage_example": "The restaurant dining room at 5:30 p.m. is always the calm before the storm."
+        },
+        {
+            "id": 596,
+            "idiom": "Carrot and stick",
+            "meaning": "A strategy mixing rewards for good behavior with penalties for poor behavior.",
+            "usage_example": "They used a carrot-and-stick policy: early-bird discounts alongside late fees."
+        },
+        {
+            "id": 597,
+            "idiom": "Cast in the same mold",
+            "meaning": "Sharing the same strong traits, values, or temperament as someone else.",
+            "usage_example": "The rookie goalkeeper is cast in the same fearless mold as the team's veteran captain."
+        },
+        {
+            "id": 598,
+            "idiom": "Catch someone off guard",
+            "meaning": "To surprise someone when they are unprepared.",
+            "usage_example": "Her direct question about the pricing tiers caught the presenter completely off guard."
+        },
+        {
+            "id": 599,
+            "idiom": "Checkered past",
+            "meaning": "A personal or organizational history containing both successes and questionable episodes.",
+            "usage_example": "The renovated harbor warehouse has a checkered past stretching back to the 1920s."
+        },
+        {
+            "id": 600,
+            "idiom": "Close to home",
+            "meaning": "Directly touching one's personal feelings, experiences, or vulnerabilities.",
+            "usage_example": "The documentary about caregiver burnout hit very close to home for him."
+        },
+        {
+            "id": 601,
+            "idiom": "Come clean",
+            "meaning": "To confess the full truth openly after hiding something.",
+            "usage_example": "He finally came clean about accidentally scratching his sister's bike."
+        },
+        {
+            "id": 602,
+            "idiom": "Come to terms with",
+            "meaning": "To gradually accept a difficult or permanent reality.",
+            "usage_example": "It took a few months to come to terms with leaving his hometown."
+        },
+        {
+            "id": 603,
+            "idiom": "Common ground",
+            "meaning": "Shared beliefs, goals, or interests that help differing sides cooperate.",
+            "usage_example": "Despite disagreeing on budgets, both teams found common ground on user safety."
+        },
+        {
+            "id": 604,
+            "idiom": "Cross one's mind",
+            "meaning": "To occur briefly as a passing thought.",
+            "usage_example": "It never even crossed my mind that the museum might be closed on Mondays."
+        },
+        {
+            "id": 605,
+            "idiom": "Cut both ways",
+            "meaning": "To have both positive and negative effects, or apply equally to both sides.",
+            "usage_example": "Flexible work hours cut both ways—more freedom, yet harder to switch off at night."
+        },
+        {
+            "id": 606,
+            "idiom": "Dead giveaway",
+            "meaning": "An obvious clue that immediately exposes a secret or truth.",
+            "usage_example": "The flour dusted across his sleeve was a dead giveaway that he'd eaten the last pastry."
+        },
+        {
+            "id": 607,
+            "idiom": "Do the heavy lifting",
+            "meaning": "To handle the hardest, most demanding part of a task.",
+            "usage_example": "A clean database schema does the heavy lifting so the application code stays simple."
+        },
+        {
+            "id": 608,
+            "idiom": "Don't sweat the small stuff",
+            "meaning": "Avoid stressing over minor inconveniences that won't matter later.",
+            "usage_example": "The tablecloth is slightly crooked, so what? Don't sweat the small stuff."
+        },
+        {
+            "id": 609,
+            "idiom": "Double down",
+            "meaning": "To strengthen one's commitment to a strategy or effort, even when challenged.",
+            "usage_example": "Instead of cutting quality during the slowdown, the bakery doubled down on fresh ingredients."
+        },
+        {
+            "id": 610,
+            "idiom": "Down the road",
+            "meaning": "At some point in the future.",
+            "usage_example": "Writing clear documentation today will save us hours of confusion down the road."
+        },
+        {
+            "id": 611,
+            "idiom": "Drown one's sorrows",
+            "meaning": "To try to forget sadness or disappointment, often by indulging in comfort or drink.",
+            "usage_example": "After losing the trivia finale, we drowned our sorrows in a giant plate of nachos."
+        },
+        {
+            "id": 612,
+            "idiom": "Easy come, easy go",
+            "meaning": "Something gained with little effort is often lost just as easily.",
+            "usage_example": "He won fifty dollars at the fair and spent it all on tacos—easy come, easy go."
+        },
+        {
+            "id": 613,
+            "idiom": "Echo chamber",
+            "meaning": "An environment where people only hear opinions that reinforce their existing beliefs.",
+            "usage_example": "Reading diverse viewpoints helps you step outside your online echo chamber."
+        },
+        {
+            "id": 614,
+            "idiom": "Eleventh-hour reprieve",
+            "meaning": "A last-second rescue or cancellation of an unfavorable outcome.",
+            "usage_example": "A surprise community grant gave the neighborhood theater an eleventh-hour reprieve."
+        },
+        {
+            "id": 615,
+            "idiom": "Face value",
+            "meaning": "Accepting something as true purely based on its surface appearance without deeper checking.",
+            "usage_example": "Never take an unbelievable online deal at face value—always check the seller."
+        },
+        {
+            "id": 616,
+            "idiom": "Fall through the cracks",
+            "meaning": "To be accidentally overlooked or forgotten inside a busy system.",
+            "usage_example": "Without a shared checklist, small client follow-ups easily fall through the cracks."
+        },
+        {
+            "id": 617,
+            "idiom": "First things first",
+            "meaning": "Important tasks should be handled before less urgent details.",
+            "usage_example": "First things first—let's make sure the server boots cleanly before tweaking the colors."
+        },
+        {
+            "id": 618,
+            "idiom": "Food coma",
+            "meaning": "The heavy drowsiness that hits right after eating a huge meal.",
+            "usage_example": "After two helpings of biryani, the whole table slipped into a peaceful food coma."
+        },
+        {
+            "id": 619,
+            "idiom": "For good measure",
+            "meaning": "Added as an extra precaution or bonus beyond what is strictly needed.",
+            "usage_example": "I packed two umbrellas and threw in a spare raincoat for good measure."
+        },
+        {
+            "id": 620,
+            "idiom": "Full steam ahead",
+            "meaning": "Proceeding with maximum energy, speed, and determination.",
+            "usage_example": "Once the permit arrived, construction moved full steam ahead."
+        },
+        {
+            "id": 621,
+            "idiom": "Get a taste of",
+            "meaning": "To experience a brief sample of something new.",
+            "usage_example": "A weekend workshop let her get a taste of woodworking before buying tools."
+        },
+        {
+            "id": 622,
+            "idiom": "Get on the same wavelength",
+            "meaning": "To understand each other intuitively and share a similar mindset.",
+            "usage_example": "Within ten minutes of brainstorming, the designer and developer were on the same wavelength."
+        },
+        {
+            "id": 623,
+            "idiom": "Give someone the runaround",
+            "meaning": "To stall or bounce someone from person to person without giving a straight answer.",
+            "usage_example": "Support gave him the runaround for three days before finally issuing a simple refund."
+        },
+        {
+            "id": 624,
+            "idiom": "Go the distance",
+            "meaning": "To persevere all the way to completion despite difficulty.",
+            "usage_example": "Building a daily habit isn't about starting fast—it's about going the distance."
+        },
+        {
+            "id": 625,
+            "idiom": "Good things come to those who wait",
+            "meaning": "Patience is often rewarded with better outcomes over time.",
+            "usage_example": "Let the sourdough rise overnight; good things come to those who wait."
+        },
+        {
+            "id": 626,
+            "idiom": "Gut feeling",
+            "meaning": "An instinctive sense or intuition about something without explicit proof.",
+            "usage_example": "I had a gut feeling we should leave ten minutes early, and we narrowly missed a traffic jam."
+        },
+        {
+            "id": 627,
+            "idiom": "Half-baked",
+            "meaning": "Poorly planned or not thoroughly thought through.",
+            "usage_example": "Let's refine the numbers so we don't pitch a half-baked strategy."
+        },
+        {
+            "id": 628,
+            "idiom": "Hands down",
+            "meaning": "Without question; decisively and unmistakably.",
+            "usage_example": "That tiny corner stall makes the best dumplings in town, hands down."
+        },
+        {
+            "id": 629,
+            "idiom": "Hard pill to swallow",
+            "meaning": "A painful reality or criticism that is tough to accept.",
+            "usage_example": "Hearing that the prototype needed a full rewrite was a hard pill to swallow."
+        },
+        {
+            "id": 630,
+            "idiom": "Have a field day",
+            "meaning": "To thoroughly enjoy an unusually rich opportunity, especially for fun or criticism.",
+            "usage_example": "Sports commentators had a field day analyzing the referee's unusual call."
+        },
+        {
+            "id": 631,
+            "idiom": "Hindsight is 20/20",
+            "meaning": "It is easy to see the right decision only after events have already unfolded.",
+            "usage_example": "Of course we should have bought umbrellas before the hike—hindsight is 20/20."
+        },
+        {
+            "id": 632,
+            "idiom": "Hit close to home",
+            "meaning": "To feel deeply personal or uncomfortably accurate.",
+            "usage_example": "Her speech about procrastinating on personal dreams hit close to home."
+        },
+        {
+            "id": 633,
+            "idiom": "Hold one's own",
+            "meaning": "To perform capably and keep pace even against strong competition.",
+            "usage_example": "Despite being the youngest debater in the room, he held his own effortlessly."
+        },
+        {
+            "id": 634,
+            "idiom": "In full swing",
+            "meaning": "Operating at peak activity and energy.",
+            "usage_example": "By 9 a.m., the Saturday spice market was already in full swing."
+        },
+        {
+            "id": 635,
+            "idiom": "In the same league",
+            "meaning": "Comparable in skill, quality, or achievement.",
+            "usage_example": "After a year of coaching, the community choir was singing in the same league as pros."
+        },
+        {
+            "id": 636,
+            "idiom": "Jump to conclusions",
+            "meaning": "To form a hasty judgment before knowing all the facts.",
+            "usage_example": "Wait until she explains what happened—don't jump to conclusions."
+        },
+        {
+            "id": 637,
+            "idiom": "Keep it under your hat",
+            "meaning": "To keep a piece of news strictly confidential.",
+            "usage_example": "Keep it under your hat for now, but we're planning a surprise dinner for Mom."
+        },
+        {
+            "id": 638,
+            "idiom": "Keep one's cool",
+            "meaning": "To remain calm and composed under pressure or provocation.",
+            "usage_example": "Even when the projector died mid-demo, she kept her cool and sketched on the whiteboard."
+        },
+        {
+            "id": 639,
+            "idiom": "Lay all one's cards on the table",
+            "meaning": "To be completely transparent about one's intentions, limits, or resources.",
+            "usage_example": "I'll lay all my cards on the table: this is our maximum budget and timeline."
+        },
+        {
+            "id": 640,
+            "idiom": "Learn the ropes",
+            "meaning": "To pick up the practical basics of a new job, tool, or activity.",
+            "usage_example": "Give yourself a couple of weeks to learn the ropes before expecting speed."
+        },
+        {
+            "id": 641,
+            "idiom": "Light at the end of the tunnel",
+            "meaning": "A hopeful sign that a long, difficult stretch is finally nearing its end.",
+            "usage_example": "Passing the final round of tests gave the exhausted team light at the end of the tunnel."
+        },
+        {
+            "id": 642,
+            "idiom": "Make a comeback",
+            "meaning": "To return to success or prominence after a decline or setback.",
+            "usage_example": "Vinyl records have made a remarkable comeback over the past decade."
+        },
+        {
+            "id": 643,
+            "idiom": "Mind over matter",
+            "meaning": "Using mental focus and willpower to overcome physical fatigue or obstacles.",
+            "usage_example": "The last two kilometers of the half-marathon were pure mind over matter."
+        },
+        {
+            "id": 644,
+            "idiom": "No-brainer",
+            "meaning": "An obvious choice that requires almost no deliberation.",
+            "usage_example": "At half the price with double the battery life, the upgrade was a no-brainer."
+        },
+        {
+            "id": 645,
+            "idiom": "Not rocket science",
+            "meaning": "Simple to understand and not nearly as complicated as people make it seem.",
+            "usage_example": "Setting up a daily cron job isn't rocket science once you see one clean example."
+        },
+        {
+            "id": 646,
+            "idiom": "Off the charts",
+            "meaning": "Far beyond ordinary levels or expectations.",
+            "usage_example": "Attendance at the open-air film night was off the charts."
+        },
+        {
+            "id": 647,
+            "idiom": "On the bright side",
+            "meaning": "Looking at the silver lining or positive angle of a setback.",
+            "usage_example": "We missed the early bus, but on the bright side, we got hot coffee first."
+        },
+        {
+            "id": 648,
+            "idiom": "On the dot",
+            "meaning": "At the exact scheduled minute; precisely punctual.",
+            "usage_example": "The daily briefing email lands in my inbox at 8:00 a.m. on the dot."
+        },
+        {
+            "id": 649,
+            "idiom": "Out of one's depth",
+            "meaning": "In a situation that is too complex or demanding for one's current skill level.",
+            "usage_example": "Trying to repair the antique pocket watch myself left me completely out of my depth."
+        },
+        {
+            "id": 650,
+            "idiom": "Parachute in",
+            "meaning": "To arrive suddenly into a situation or project without prior background.",
+            "usage_example": "Consultants can't just parachute in for an hour and grasp ten years of team culture."
+        },
+        {
+            "id": 651,
+            "idiom": "Pay it forward",
+            "meaning": "To respond to someone's kindness by helping another person in turn.",
+            "usage_example": "A stranger covered his bus fare once, so he loves to pay it forward whenever he can."
+        },
+        {
+            "id": 652,
+            "idiom": "Peace of mind",
+            "meaning": "A feeling of calm, safety, and freedom from worry or anxiety.",
+            "usage_example": "Automated nightly backups give every developer genuine peace of mind."
+        },
+        {
+            "id": 653,
+            "idiom": "Play devil's advocate",
+            "meaning": "To argue the opposite viewpoint intentionally to stress-test an idea.",
+            "usage_example": "Before we sign, let me play devil's advocate and check every possible downside."
+        },
+        {
+            "id": 654,
+            "idiom": "Pull one's weight",
+            "meaning": "To contribute one's fair share of effort in a group task.",
+            "usage_example": "Group projects run smoothly when everyone pulls their weight."
+        },
+        {
+            "id": 655,
+            "idiom": "Put a pin in it",
+            "meaning": "To pause a discussion topic temporarily and return to it later.",
+            "usage_example": "Great idea—let's put a pin in it until we finish today's agenda."
+        },
+        {
+            "id": 656,
+            "idiom": "Read the room",
+            "meaning": "To sense the unspoken mood or atmosphere of a group and adapt accordingly.",
+            "usage_example": "He cracked a joke right after tough news because he completely failed to read the room."
+        },
+        {
+            "id": 657,
+            "idiom": "Ring true",
+            "meaning": "To sound genuine, honest, and convincing.",
+            "usage_example": "Her simple, direct apology rang true immediately."
+        },
+        {
+            "id": 658,
+            "idiom": "A clean break",
+            "meaning": "A complete and decisive end to a past situation, habit, or relationship.",
+            "usage_example": "Switching off work notifications on weekends helped him make a clean break from burnout."
+        },
+        {
+            "id": 659,
+            "idiom": "Second nature",
+            "meaning": "A skill or habit practiced so thoroughly that it feels effortless and automatic.",
+            "usage_example": "After a month of touch-typing, keyboard shortcuts become second nature."
+        },
+        {
+            "id": 660,
+            "idiom": "Set the tone",
+            "meaning": "To establish the general mood, energy, or standard for what follows.",
+            "usage_example": "Starting the morning with five quiet minutes of reading sets the tone for the whole day."
+        },
+        {
+            "id": 661,
+            "idiom": "Silver lining",
+            "meaning": "A hopeful or advantageous element hidden inside a disappointing event.",
+            "usage_example": "The rainy weekend canceled our hike, but the silver lining was finally finishing my book."
+        },
+        {
+            "id": 662,
+            "idiom": "Speak volumes",
+            "meaning": "To reveal a great deal of meaning without needing many words.",
+            "usage_example": "His quiet consistency when nobody was watching spoke volumes about his character."
+        },
+        {
+            "id": 663,
+            "idiom": "Stand the test of time",
+            "meaning": "To remain valuable, durable, or relevant over many years.",
+            "usage_example": "Simple, readable code always stands the test of time better than flashy tricks."
+        },
+        {
+            "id": 664,
+            "idiom": "Step up to the plate",
+            "meaning": "To accept responsibility and take decisive action when needed.",
+            "usage_example": "When the lead organizer fell ill, Maya stepped up to the plate and ran the event."
+        },
+        {
+            "id": 665,
+            "idiom": "Take it in stride",
+            "meaning": "To handle a surprise or setback calmly without letting it derail you.",
+            "usage_example": "When the flight was delayed three hours, he took it in stride and caught up on reading."
+        },
+        {
+            "id": 666,
+            "idiom": "Time will tell",
+            "meaning": "Only the passage of time will reveal whether a decision or prediction was right.",
+            "usage_example": "We think this simpler design will last for years, and time will tell."
+        },
+        {
+            "id": 667,
+            "idiom": "Think on one's feet",
+            "meaning": "To react quickly and adapt smartly without advance preparation.",
+            "usage_example": "Live Q&A sessions are the best training for learning to think on your feet."
+        },
+        {
+            "id": 668,
+            "idiom": "Throw a wrench in the works",
+            "meaning": "To disrupt a smoothly running plan with an unexpected obstacle.",
+            "usage_example": "A sudden power cut threw a wrench in the works right before the livestream."
+        },
+        {
+            "id": 669,
+            "idiom": "Trial and error",
+            "meaning": "Finding the right solution by experimenting, observing mistakes, and adjusting.",
+            "usage_example": "Perfecting a crisp dosa batter took a few Sundays of tasty trial and error."
+        },
+        {
+            "id": 670,
+            "idiom": "Turn the corner",
+            "meaning": "To pass the hardest point of a difficulty and begin improving.",
+            "usage_example": "After a rough winter, the small bookstore finally turned the corner this spring."
+        },
+        {
+            "id": 671,
+            "idiom": "Worth its weight in gold",
+            "meaning": "Extremely valuable, helpful, or indispensable.",
+            "usage_example": "A calm colleague who spots edge cases early is worth their weight in gold."
+        }
+    ]
+}
