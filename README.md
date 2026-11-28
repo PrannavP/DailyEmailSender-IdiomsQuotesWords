@@ -25,6 +25,7 @@ Built using a helper pattern so the code stays clean, runs easily on a VPS cron 
 ```text
 DailyEmailSender-IdiomsQuotesWords/
 ├── main.py                      # Calls helpers, builds email, sends it, updates history
+├── test.py                      # Sends a random [TEST] email without updating history
 ├── config.py                    # Loads Gmail SMTP settings from .env
 ├── helpers/
 │   ├── __init__.py
@@ -84,6 +85,16 @@ python3 main.py --dry-run --preview-html preview.html
 
 ### 3. Send a Test Email
 
+Send a random `[TEST]` email to check Gmail delivery without touching `sent_history.json`:
+
+```bash
+python3 test.py
+```
+
+### 4. Run the Daily Script
+
+Send today's email and record the sent IDs in `sent_history.json`:
+
 ```bash
 python3 main.py
 ```
@@ -92,6 +103,7 @@ On Windows with the Python launcher:
 
 ```powershell
 py main.py --dry-run
+py test.py
 py main.py
 ```
 
